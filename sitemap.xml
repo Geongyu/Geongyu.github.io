@@ -3,11 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://geongyu.github.io/</loc>
-<<<<<<< HEAD
     <lastmod>2026-11-30</lastmod>
-=======
-    <lastmod>2026-11-30</lastmod>
->>>>>>> 9658910 (Split the site into a general AI version and a link-only medical/bio version, split publications into peer-reviewed and preprints, and update the LLM system, external validation and funding wording)
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://geongyu.github.io/"/>
@@ -17,11 +13,7 @@
   </url>
   <url>
     <loc>https://geongyu.github.io/ko/</loc>
-<<<<<<< HEAD
     <lastmod>2026-11-30</lastmod>
-=======
-    <lastmod>2026-11-30</lastmod>
->>>>>>> 9658910 (Split the site into a general AI version and a link-only medical/bio version, split publications into peer-reviewed and preprints, and update the LLM system, external validation and funding wording)
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://geongyu.github.io/"/>
@@ -31,11 +23,7 @@
   </url>
   <url>
     <loc>https://geongyu.github.io/ja/</loc>
-<<<<<<< HEAD
     <lastmod>2026-11-30</lastmod>
-=======
-    <lastmod>2026-11-30</lastmod>
->>>>>>> 9658910 (Split the site into a general AI version and a link-only medical/bio version, split publications into peer-reviewed and preprints, and update the LLM system, external validation and funding wording)
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://geongyu.github.io/"/>

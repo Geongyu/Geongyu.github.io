@@ -14,7 +14,7 @@ stripped from the output so each language page is a clean, indexable document.
 
 Usage:  python3 build_i18n.py        (run from the repository root, then commit ko/ and ja/)
 """
-import html, os, re, sys, datetime
+import html, os, re, sys, datetime, xml.dom.minidom
 TODAY = datetime.date.today().isoformat()
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -277,10 +277,12 @@ def main():
     # keep sitemap <lastmod> in step with the footer date
     upd = re.search(r"LAST UPDATED (\d{4}-\d{2}-\d{2})", src)
     smap = os.path.join(ROOT, "sitemap.xml")
+    if os.path.exists(smap):
+        xml.dom.minidom.parse(smap)  # stop the build if the sitemap is not well-formed (e.g. conflict markers)
     if upd and os.path.exists(smap):
-        xml = open(smap, encoding="utf-8", newline="").read()
-        new_xml = re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", f"<lastmod>{upd.group(1)}</lastmod>", xml)
-        if new_xml != xml:
+        smap_text = open(smap, encoding="utf-8", newline="").read()
+        new_xml = re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", f"<lastmod>{upd.group(1)}</lastmod>", smap_text)
+        if new_xml != smap_text:
             with open(smap, "w", encoding="utf-8", newline="") as f:
                 f.write(new_xml)
             print(f"sitemap.xml ← lastmod {upd.group(1)}")
