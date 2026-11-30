@@ -97,11 +97,11 @@ EN = {
     "h_talks": "Conference Presentations",
     "jobs": [
         ("OMIXAI (formerly RadiSen)", "Feb 2025 – Present", "AI Researcher · Seoul", [
-            "Lead multi-omics R&amp;D combining proteomics, RNA and H&amp;E to predict drug response in an 8-person team (4 proteomics, 4 AI); fine-tuned proteomic foundation models with LoRA/PEFT and reproduced a molecular foundation model (MiniMol) with pretraining-data scaling experiments.",
+            "Technical lead for multi-omics R&amp;D combining proteomics, RNA and H&amp;E to predict drug response in an 8-person team (4 proteomics, 4 AI); fine-tuned proteomic foundation models with LoRA/PEFT and reproduced a molecular foundation model (MiniMol) with pretraining-data scaling experiments.",
             "Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D) and externally validated drug-response models on an independent human-sarcoma cohort (drug ranking held moderately; weak cell-line ranking improved).",
             "Built an LLM-based proteomics auto-insight system (FastAPI, Next.js, LangChain; Enrichr/STRING, PDF reports, Q&amp;A), deployed in-house for ~9 months, plus a prototype that interprets model predictions and SHAP values.",
             "Planned and ran OMIXAI's Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).",
-            "Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released); ran half of the experiments, incl. baselines. The method ranked 1st of 15 in the paper's benchmark on three TCGA cancers (gene-wise PCC).",
+            "Co-first author of MoSPR (gene expression from H&amp;E, code released): designed the evaluation protocol and chose the comparison models following CPNN; ran half of the experiments. Ranked 1st of 15 in the paper's benchmark (three TCGA cancers).",
         ]),
         ("Deep Bio", "Mar 2021 – Jan 2025", "AI Researcher · Seoul", [
             "First-authored a two-hospital study (n=125) predicting Oncotype DX recurrence-score risk groups from H&amp;E slides alone (Scientific Reports 2025; sensitivity 0.86 / 0.75 / 0.53 for low / intermediate / high risk). Built a WSI pipeline that processed 500+ slides.",
@@ -122,7 +122,7 @@ EN = {
     "education": [
         ("M.S. Data Science · Seoul National University of Science and Technology (SeoulTech)", "2019 – 2021",
          "Advisor: Prof. Sangheum Hwang · Thesis: “Utilizing Feature-wise Contrastive Loss for Improving Segmentation Performance.”"),
-        ("B.S. Information Security · Daejeon University", "2012 – 2019", ""),
+        ("B.S. Information Security · Daejeon University", "2012 – 2019", "Incl. ROKA military service (Oct 2013 – Jul 2015) and a ~4-month English semester at Asia Pacific University, Kuala Lumpur (2015)."),
     ],
     "skills": [
         ("Deep Learning", "PyTorch, HuggingFace, PEFT / LoRA, Accelerate, DDP / FSDP"),
@@ -182,11 +182,11 @@ KO = {
     "h_talks": "학회 발표",
     "jobs": [
         ("OMIXAI(구 래디센)", "2025.02 – 현재", "AI 리서처 · 서울", [
-            "프로테오믹스·RNA와 H&amp;E 병리를 통합한 약물 반응 예측 멀티오믹스 모델 R&amp;D 주도(진행 중, 8인 팀: 단백체 분석 4명·AI 4명), 단백체 파운데이션 모델 LoRA/PEFT 미세조정, 분자 파운데이션 모델(MiniMol) 사전학습 재현 및 데이터 규모 실험",
+            "프로테오믹스·RNA와 H&amp;E 병리를 통합한 약물 반응 예측 멀티오믹스 모델 R&amp;D 기술 리드(진행 중, 8인 팀: 단백체 분석 4명·AI 4명), 단백체 파운데이션 모델 LoRA/PEFT 미세조정, 분자 파운데이션 모델(MiniMol) 사전학습 재현 및 데이터 규모 실험",
             "수의 종양 CDSS(IPET 국가 R&amp;D)용 반려견 종양 약물 추천 알고리즘 개발, Pan-Sarcoma 과제에서 독립 사람 육종 코호트로 약물 반응 모델 외부검증(약물 간 순위 예측 일정 수준 유지, 낮았던 세포주 간 순위는 약물별 상호작용 항으로 개선)",
             "LLM 기반 단백체 자동 해석 시스템 설계·구현(FastAPI·Next.js·LangChain, GPT-4o/Gemini, Enrichr·STRING 연동, PDF 리포트, 결과 질의응답), 사내 서버 배포 후 약 9개월 운영, 모델 예측·SHAP 기여도 해석 프로토타입 구현",
             "Arc Institute Virtual Cell Challenge에 OMIXAI 팀으로 참가해 기획과 실험을 직접 수행(만능줄기세포 CRISPR 녹다운 반응 예측)",
-            "H&amp;E 기반 유전자 발현 예측 모델 MoSPR 공동 제1저자, 베이스라인 비교 등 실험 절반 담당(논문 벤치마크 15개 비교 모델 중 유전자별 PCC 1위, TCGA 3개 암종, 프리프린트·코드 공개)",
+            "H&amp;E 기반 유전자 발현 예측 모델 MoSPR 공동 제1저자, CPNN을 참고해 검증 방법과 비교 모델을 직접 설계·선정하고 베이스라인 비교 등 실험 절반 담당(논문 벤치마크 15개 비교 모델 중 유전자별 PCC 1위, TCGA 3개 암종, 프리프린트·코드 공개)",
             "G2L 논문(AAAI 2026 워크숍 W3PHIAI 구두 발표) 및 삼중음성 유방암 공간 프로테오믹스 프리프린트(2026) 공저자",
         ]),
         ("딥바이오", "2021.03 – 2025.01", "AI 리서처 · 서울", [
@@ -269,11 +269,11 @@ JA = {
     "h_talks": "学会発表",
     "jobs": [
         ("OMIXAI (旧RadiSen)", "2025.02 – 現在", "AIリサーチャー · ソウル", [
-            "プロテオミクス・RNA・H&amp;Eを統合した薬剤応答予測のマルチオミクス研究開発を主導(プロテオーム解析4名・AI 4名の8人チーム)、プロテオーム基盤モデルのLoRA/PEFT微調整、分子基盤モデル(MiniMol)の事前学習再現とデータ量実験",
+            "プロテオミクス・RNA・H&amp;Eを統合した薬剤応答予測のマルチオミクス研究開発の技術リードを担当(プロテオーム解析4名・AI 4名の8人チーム)、プロテオーム基盤モデルのLoRA/PEFT微調整、分子基盤モデル(MiniMol)の事前学習再現とデータ量実験",
             "獣医腫瘍CDSS(IPET国家R&amp;D)向けに犬の腫瘍の薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題では独立したヒト肉腫コホートで薬剤応答モデルを外部検証(薬剤間の順位予測は一定水準を維持、低かった細胞株間の順位は薬剤別交互作用項で改善)",
             "LLMベースのプロテオミクス自動解釈システムを設計・実装(FastAPI・Next.js・LangChain、Enrichr・STRING、PDFレポート、質疑応答)、社内で約9か月運用、モデル予測とSHAPの解釈プロトタイプも実装",
             "Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当(多能性幹細胞のCRISPRノックダウン応答予測)",
-            "H&amp;E画像から遺伝子発現を予測するMoSPR論文の共同筆頭著者。ベースライン比較を含む実験の約半分を担当(TCGA 3がん種での論文内比較で遺伝子別PCCが15手法中1位)",
+            "H&amp;E画像から遺伝子発現を予測するMoSPR論文の共同筆頭著者。CPNNを参考に検証方法と比較モデルを自ら設計・選定し、ベースライン比較を含む実験の約半分を担当(TCGA 3がん種での論文内比較で遺伝子別PCCが15手法中1位)",
             "G2L論文(AAAI 2026 ワークショップ W3PHIAI 口頭発表)およびトリプルネガティブ乳がんの空間プロテオミクス研究(プレプリント、2026)の共著者",
         ]),
         ("Deep Bio", "2021.03 – 2025.01", "AIリサーチャー · ソウル", [
@@ -296,7 +296,7 @@ JA = {
     "education": [
         ("修士(データサイエンス) · ソウル科学技術大学校(SeoulTech)", "2019 – 2021",
          "指導教員：ファン・サンフム教授 · 修士論文：「Utilizing Feature-wise Contrastive Loss for Improving Segmentation Performance」"),
-        ("学士(情報セキュリティ) · 大田大学校", "2012 – 2019", ""),
+        ("学士(情報セキュリティ) · 大田大学校", "2012 – 2019", "兵役(韓国陸軍 ROKA、2013年10月 – 2015年7月)と、マレーシア・クアラルンプールのAsia Pacific University(APU)での1学期の英語研修(2015年、約4か月)を含む"),
     ],
     "skills": [
         ("深層学習", "PyTorch, HuggingFace, PEFT / LoRA, Accelerate, DDP / FSDP"),

@@ -458,7 +458,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <p class="lede">異なるデータを一つの表現に結びつけ、学習時に見ていない環境でも性能が保たれるかを検証します。モデル研究からデータパイプライン、LLMベースの自動化システムの社内導入まで、自ら実装してきました。最近は薬剤応答モデリングとLLMエージェントのワークフローへと領域を広げています。</p>
       
       <div class="chips">
-        <a class="chip cv" id="cvbtn" href="/assets/Geongyu_Lee_CV_JA.pdf" download>CV (PDF)</a>
+        <a class="chip cv" id="cvbtn" href="/assets/Geongyu_Lee_CV_AI_JA.pdf" download>CV (PDF)</a>
         <a class="chip" href="mailto:rjsrb365@gmail.com">メール</a>
         <a class="chip" aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=43BuluYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
         <a class="chip" aria-label="GitHub" title="GitHub" href="https://github.com/Geongyu" target="_blank" rel="noopener">GitHub</a>
@@ -514,13 +514,13 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="sub">クロスモーダル学習 · マルチオミクス · 薬剤応答</div>
           <ul><li>LLMベースのプロテオミクス自動解釈システムを設計・実装(FastAPI・Next.js・LangChain、GPT-4o/Gemini)、社内サーバーで約9か月運用。モデル予測とSHAP寄与度を解釈する連携プロトタイプも実装</li><li>プロテオミクス・RNA・H&amp;Eを統合した薬剤応答予測のマルチオミクスR&amp;Dを主導(プロテオーム解析4名・AI 4名の8人チーム)。プロテオーム基盤モデルのLoRA/PEFT微調整、協力会社とのデータ転送システム構築</li><li>獣医腫瘍CDSSの薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題で独立したヒト肉腫コホートを用いて薬剤応答モデルを外部検証</li><li>H&amp;Eから遺伝子発現を予測するMoSPRの共同筆頭著者(コード公開)、Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当</li></ul>
         <details class="project-detail"><summary>詳細</summary><ul>
-            <li>プロテオミクス・RNAとH&E病理画像を統合して薬剤応答を予測するマルチオミクスモデルの研究開発を主導(進行中)</li>
+            <li>プロテオミクス・RNAとH&E病理画像を統合して薬剤応答を予測するマルチオミクスモデルの研究開発の技術リードを担当(進行中)</li>
             <li>プロテオーム基盤モデル用コーパスの構築とLoRA/PEFTによる微調整</li>
             <li>公開された分子基盤モデル(MiniMol)を事前学習から再現し、約8,300万分子のデータセット(PM6)からスキャフォールド基準のサブセットを作成して、事前学習データ量による性能変化を検証(GNN・RDKit)</li>
             <li>獣医腫瘍CDSS(IPET国家R&D)向けの犬の腫瘍に対する薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題では独立したヒト肉腫コホートで薬剤応答モデルを外部検証(薬剤間の順位予測は一定の水準を保ち、低かった細胞株間の順位予測は薬剤ごとの交互作用項で改善)</li>
             <li>LLMベースのプロテオミクス自動解釈システムを設計・実装(FastAPI・Next.js・LangChain、GPT-4o/Gemini、Enrichr・STRING連携、PDFレポート自動生成、結果への質疑応答)、社内で約9か月運用。モデル予測とSHAP寄与度をエージェントが解釈する連携プロトタイプも実装</li>
             <li>Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当(多能性幹細胞のCRISPRノックダウン応答予測)</li>
-            <li>H&E画像から遺伝子発現を予測するMoSPRの共同筆頭著者(プレプリント・コード公開)。ベースライン比較を含む実験の約半分を担当</li>
+            <li>H&E画像から遺伝子発現を予測するMoSPRの共同筆頭著者(プレプリント・コード公開)。CPNNを参考に検証方法と比較モデルを自ら設計・選定し、ベースライン比較を含む実験の約半分を担当</li>
             <li>G2L論文(AAAI 2026 ワークショップ W3PHIAI 論文採択、共著者による口頭発表)およびトリプルネガティブ乳がんの空間プロテオミクス研究(プレプリント、2026)の共著者</li>
             
           </ul></details></div>
@@ -794,7 +794,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">プレプリント</span> <span class="meta-unit">2026</span> <span class="meta-unit">査読中</span> <span class="meta-unit">共同筆頭著者 †</span></span>
           <h3><a href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">MoSPR: <span class="term">Histology-to-Gene</span> Expression Prediction with <span class="term">Morpho-Spatial</span> Macrostates and <span class="term">Low-Rank</span> Molecular Programs</a></h3>
 
-        <details class="research-detail"><summary>研究概要</summary><p>WSIパッチを形態学的ミクロ状態にまとめ、空間的隣接関係からマクロ状態(macrostate)を抽出し、低ランク分子プログラムで遺伝子発現を予測する線形回帰フレームワークです。TCGAの3がん種で14の比較手法を上回り、少ない学習データでもその優位を維持しました。線形構造のため、予測を大域・領域別の分子プログラムに分解して解釈できます。私はもう一人の共同筆頭著者と実験を分担し、14の比較手法との実験を担当したほか、付録の一部執筆と原稿の校正を行いました。アイデアと本文は責任著者が主導しました。</p><div class="metrics"><span class="meta-unit"><span>遺伝子別PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">論文内の比較実験で15手法中1位</span></div></details></div>
+        <details class="research-detail"><summary>研究概要</summary><p>WSIパッチを形態学的ミクロ状態にまとめ、空間的隣接関係からマクロ状態(macrostate)を抽出し、低ランク分子プログラムで遺伝子発現を予測する線形回帰フレームワークです。TCGAの3がん種で14の比較手法を上回り、少ない学習データでもその優位を維持しました。線形構造のため、予測を大域・領域別の分子プログラムに分解して解釈できます。私はCPNNを参考に検証方法と比較モデルを自ら選定し、もう一人の共同筆頭著者と実験を分担して14の比較手法との実験を担当したほか、付録の一部執筆と原稿の校正を行いました。アイデアと本文は責任著者が主導しました。</p><div class="metrics"><span class="meta-unit"><span>遺伝子別PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">論文内の比較実験で15手法中1位</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">arXiv ↗</a>
           <a class="go" href="https://github.com/Radisen-Panthera/MoSPR" target="_blank" rel="noopener">Code ↗</a>

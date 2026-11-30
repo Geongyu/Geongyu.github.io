@@ -30,7 +30,7 @@ META = {
         "og_description": "멀티모달 학습, 모델 해석, 신뢰성 평가를 연구하는 머신러닝 리서처 이건규의 포트폴리오입니다. 문제 설정부터 모델 구현, 실험 설계, 논문 작성까지 직접 합니다.",
         "image_alt": "이건규 · 머신러닝 리서처 · Multimodal Learning · Interpretability · Reliable ML",
         "ld_description": "멀티모달 학습, 모델 해석, 신뢰성 평가를 연구하는 머신러닝 리서처 이건규의 포트폴리오입니다. 문제 설정부터 모델 구현, 실험 설계, 논문 작성까지 직접 합니다.",
-        "cv": "/assets/Geongyu_Lee_CV_KO.pdf",
+        "cv": "/assets/Geongyu_Lee_CV_AI_KO.pdf",
     },
     "ja": {
         "lang": "ja", "locale": "ja_JP", "dir": "ja",
@@ -40,7 +40,7 @@ META = {
         "og_description": "マルチモーダル学習、解釈可能性、信頼性評価に取り組む機械学習リサーチャー、イ・ゴンギュのポートフォリオです。研究課題の設定からモデル開発、実験設計、論文執筆まで取り組みます。",
         "image_alt": "イ・ゴンギュ · 機械学習リサーチャー · Multimodal Learning · Interpretability · Reliable ML",
         "ld_description": "マルチモーダル学習、解釈可能性、信頼性評価に取り組む機械学習リサーチャー、イ・ゴンギュのポートフォリオです。研究課題の設定からモデル開発、実験設計、論文執筆まで取り組みます。",
-        "cv": "/assets/Geongyu_Lee_CV_JA.pdf",
+        "cv": "/assets/Geongyu_Lee_CV_AI_JA.pdf",
     },
 }
 
@@ -237,7 +237,7 @@ def localise_head(s, m):
     s = sub1(rf'<a class="langopt" href="/{m["dir"]}/" hreflang="{m["lang"]}" lang="{m["lang"]}">',
              f'<a class="langopt is-active" href="/{m["dir"]}/" hreflang="{m["lang"]}" lang="{m["lang"]}" aria-current="page">', s)
     # CV download (optional: the chip is currently hidden and may be removed entirely)
-    s = sub_opt(r'href="/assets/Geongyu_Lee_CV_EN\.pdf"', f'href="{m["cv"]}"', s)
+    s = sub_opt(r'href="/assets/Geongyu_Lee_CV_AI_EN\.pdf"', f'href="{m["cv"]}"', s)
     return s
 
 

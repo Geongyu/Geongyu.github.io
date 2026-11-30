@@ -22,6 +22,7 @@ import pathlib
 import subprocess
 
 from content import EDITIONS, PUBS, SCHOLAR
+from content_ai import EDITIONS_AI
 
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -99,77 +100,116 @@ def render_html(d, inline_css=None):
 
     a(f'<p class="summary">{d["summary"]}</p>')
 
-    # publications
-    a("<section>")
-    scholar = html.escape(d.get("scholar", SCHOLAR))
-    a(f'<h2><span>{d["h_pubs"]}</span><span class="scholar"><a href="{scholar}">{d["scholar_note"]}</a></span></h2>')
-    for i, (title, venue, extra) in enumerate(PUBS, 1):
-        extra = extra[d["lang"]] if isinstance(extra, dict) else extra
-        # a short extra stays on one line; a long one breaks only between segments
-        if not extra:
-            x = ""
-        elif text_width(extra) < 60:
-            x = f' <span class="x nw">{extra}</span>'
-        else:
-            x = f' <span class="x">{meta_html(extra, lead_dot=False)}</span>'
-        a(f'<div class="pub"><div class="n">{i}</div><div class="body">'
-          f'<span class="t">{title}</span> <span class="v">{venue}</span>{x}</div></div>')
-    a("</section>")
+    sections = {}
 
-    # experience
-    a("<section>")
-    a(f'<h2>{d["h_exp"]}</h2>')
-    for co, when, sub, bullets in d["jobs"]:
-        a('<div class="job">')
-        a(f'<div class="job-h"><span class="co">{co}</span><span class="when">{when}</span></div>')
-        a(f'<div class="sub">{sub}</div>')
-        a("<ul>" + "".join(f"<li>{b}</li>" for b in bullets) + "</ul>")
-        a("</div>")
-    a("</section>")
+    def _pubs():
+        p = []
+        a = p.append
+        a("<section>")
+        scholar = html.escape(d.get("scholar", SCHOLAR))
+        a(f'<h2><span>{d["h_pubs"]}</span><span class="scholar"><a href="{scholar}">{d["scholar_note"]}</a></span></h2>')
+        ids = d.get("pub_ids") or range(1, len(PUBS) + 1)
+        for i, (title, venue, extra) in enumerate((PUBS[k - 1] for k in ids), 1):
+            extra = extra[d["lang"]] if isinstance(extra, dict) else extra
+            # a short extra stays on one line; a long one breaks only between segments
+            if not extra:
+                x = ""
+            elif text_width(extra) < 60:
+                x = f' <span class="x nw">{extra}</span>'
+            else:
+                x = f' <span class="x">{meta_html(extra, lead_dot=False)}</span>'
+            a(f'<div class="pub"><div class="n">{i}</div><div class="body">'
+              f'<span class="t">{title}</span> <span class="v">{venue}</span>{x}</div></div>')
+        a("</section>")
+        return p
+    sections["pubs"] = _pubs
 
-    # projects
-    a("<section>")
-    a(f'<h2>{d["h_proj"]}</h2>')
-    for title, org, desc in d["projects"]:
-        a(f'<div class="item"><div class="h">{title} <span class="org">· {org}</span></div>'
-          f'<div class="d">{desc}</div></div>')
-    a("</section>")
+    def _exp():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_exp"]}</h2>')
+        for co, when, sub, bullets in d["jobs"]:
+            a('<div class="job">')
+            a(f'<div class="job-h"><span class="co">{co}</span><span class="when">{when}</span></div>')
+            a(f'<div class="sub">{sub}</div>')
+            a("<ul>" + "".join(f"<li>{b}</li>" for b in bullets) + "</ul>")
+            a("</div>")
+        a("</section>")
+        return p
+    sections["exp"] = _exp
 
-    # education
-    a("<section>")
-    a(f'<h2>{d["h_edu"]}</h2>')
-    for title, when, desc in d["education"]:
-        a(f'<div class="item"><div class="h edu"><span>{title}</span><span class="when">{when}</span></div>'
-          f'<div class="d">{desc}</div></div>')
-    a("</section>")
+    def _proj():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_proj"]}</h2>')
+        for title, org, desc in d["projects"]:
+            a(f'<div class="item"><div class="h">{title} <span class="org">· {org}</span></div>'
+              f'<div class="d">{desc}</div></div>')
+        a("</section>")
+        return p
+    sections["proj"] = _proj
 
-    # skills
-    a("<section>")
-    a(f'<h2>{d["h_skills"]}</h2>')
-    for k, v in d["skills"]:
-        a(f'<div class="skill"><div class="k">{k}</div><div class="v">{v}</div></div>')
-    a("</section>")
+    def _edu():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_edu"]}</h2>')
+        for title, when, desc in d["education"]:
+            a(f'<div class="item"><div class="h edu"><span>{title}</span><span class="when">{when}</span></div>'
+              f'<div class="d">{desc}</div></div>')
+        a("</section>")
+        return p
+    sections["edu"] = _edu
 
-    # awards
-    a("<section>")
-    a(f'<h2>{d["h_awards"]}</h2>')
-    for title, meta in d["awards"]:
-        a(f'<div class="li"><b>{title}</b> <span class="m">{meta_html(meta)}</span></div>')
-    a("</section>")
+    def _skills():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_skills"]}</h2>')
+        for k, v in d["skills"]:
+            a(f'<div class="skill"><div class="k">{k}</div><div class="v">{v}</div></div>')
+        a("</section>")
+        return p
+    sections["skills"] = _skills
 
-    # talks
-    a("<section>")
-    a(f'<h2>{d["h_talks"]}</h2>')
-    for title, meta in d["talks"]:
-        a(f'<div class="li">{title} <span class="m">{meta_html(meta)}</span></div>')
-    a("</section>")
+    def _awards():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_awards"]}</h2>')
+        for title, meta in d["awards"]:
+            a(f'<div class="li"><b>{title}</b> <span class="m">{meta_html(meta)}</span></div>')
+        a("</section>")
+        return p
+    sections["awards"] = _awards
 
-    # community & service
-    a("<section>")
-    a(f'<h2>{d["h_service"]}</h2>')
-    for title, meta in d["service"]:
-        a(f'<div class="li">{title} <span class="m">{meta_html(meta)}</span></div>')
-    a("</section>")
+    def _talks():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_talks"]}</h2>')
+        for title, meta in d["talks"]:
+            a(f'<div class="li">{title} <span class="m">{meta_html(meta)}</span></div>')
+        a("</section>")
+        return p
+    sections["talks"] = _talks
+
+    def _service():
+        p = []
+        a = p.append
+        a("<section>")
+        a(f'<h2>{d["h_service"]}</h2>')
+        for title, meta in d["service"]:
+            a(f'<div class="li">{title} <span class="m">{meta_html(meta)}</span></div>')
+        a("</section>")
+        return p
+    sections["service"] = _service
+
+    order = d.get("order") or ["pubs", "exp", "proj", "edu", "skills", "awards", "talks", "service"]
+    for key in order:
+        p.extend(sections[key]())
 
     a("</body></html>")
     return "\n".join(p)
@@ -247,7 +287,7 @@ def main():
     else:
         print("engine: WeasyPrint")
 
-    for code, d in EDITIONS.items():
+    for code, d in {**EDITIONS, **EDITIONS_AI}.items():
         out = outdir / f"Geongyu_Lee_CV_{code}.pdf"
         html_path = WORKDIR / f"cv_{code}.html"
         html = render_html(d, inline_css=css_text)

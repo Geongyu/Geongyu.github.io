@@ -152,10 +152,10 @@ duplicate headline metrics or hiding page content behind entrance animations.
 
 ### CV PDFs
 
-The CV source lives in `cv/` (`content.py` for text, `cv.css` for layout). `build_cv.py` uses WeasyPrint when it is installed and otherwise prints with headless Chrome or Edge (set `CHROME` to point at a specific browser). Fonts load from the web, so build with internet access. The CV lists email, GitHub, Google Scholar and the portfolio; the phone number is intentionally left out.
+The CV source lives in `cv/` (`content.py` for the computational-pathology editions linked from `/bio/`, `content_ai.py` for the general-AI editions linked from `/`, `/ko/` and `/ja/`, `cv.css` for layout). An edition can set its own section `order` and a `pub_ids` subset of the shared publication list. `build_cv.py` uses WeasyPrint when it is installed and otherwise prints with headless Chrome or Edge (set `CHROME` to point at a specific browser). Fonts load from the web, so build with internet access. The CV lists email, GitHub, Google Scholar and the portfolio; the phone number is intentionally left out.
 
 ```bash
-python3 cv/build_cv.py assets   # → assets/Geongyu_Lee_CV_{EN,KO,JA}.pdf
+python3 cv/build_cv.py assets   # → assets/Geongyu_Lee_CV_{EN,KO,JA}.pdf (bio) and Geongyu_Lee_CV_AI_{EN,KO,JA}.pdf (general)
 ```
 
 ### SEO checklist

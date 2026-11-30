@@ -449,7 +449,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       
       <p class="lede">I build models that combine H&amp;E pathology with proteomics and RNA to predict tumor risk groups, gene expression and drug response. Drawing on multi-site cohort validation and MFDS regulatory work, I produce evidence that clinical and biological teams can check.</p>
       <div class="chips">
-        <a class="chip cv" id="cvbtn" href="/assets/Geongyu_Lee_CV_EN.pdf" download>CV (PDF)</a>
+        <a class="chip cv" href="/assets/Geongyu_Lee_CV_EN.pdf" download>CV (PDF)</a>
         <a class="chip" href="mailto:rjsrb365@gmail.com">Email</a>
         <a class="chip" aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=43BuluYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
         <a class="chip" aria-label="GitHub" title="GitHub" href="https://github.com/Geongyu" target="_blank" rel="noopener">GitHub</a>
@@ -503,15 +503,15 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="what">
           <h3>AI Researcher</h3>
           <div class="sub">Cross-modal learning · Multi-omics · Drug response</div>
-          <ul><li>Lead multi-omics R&amp;D that combines proteomics, RNA and H&amp;E for drug-response prediction in an 8-person team (4 proteomics, 4 AI), including LoRA/PEFT fine-tuning of proteomic foundation models. In external validation on an independent human-sarcoma cohort, drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li><li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D); planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; ran about half of the experiments); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Built an LLM-based proteomics auto-insight system with Enrichr and STRING analysis (deployed in-house, ~9 months), a prototype that interprets model predictions and SHAP attributions, and a data-transfer system with a partner company.</li></ul>
+          <ul><li>Technical lead for multi-omics R&amp;D that combines proteomics, RNA and H&amp;E for drug-response prediction in an 8-person team (4 proteomics, 4 AI), including LoRA/PEFT fine-tuning of proteomic foundation models. In external validation on an independent human-sarcoma cohort, drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li><li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D); planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; designed the evaluation protocol and chose the comparison models following CPNN, and ran about half of the experiments); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Built an LLM-based proteomics auto-insight system with Enrichr and STRING analysis (deployed in-house, ~9 months), a prototype that interprets model predictions and SHAP attributions, and a data-transfer system with a partner company.</li></ul>
         <details class="project-detail"><summary>Details</summary><ul>
-            <li>Lead R&amp;D on a multi-omics model that combines proteomics and RNA with H&amp;E pathology to predict drug response (in progress).</li>
+            <li>Technical lead for R&amp;D on a multi-omics model that combines proteomics and RNA with H&amp;E pathology to predict drug response (in progress).</li>
             <li>Built a proteomics foundation-model corpus and fine-tuned models with LoRA/PEFT.</li>
             <li>Reproduced a published molecular foundation model (MiniMol) end-to-end, including pretraining, and ran pretraining-data scaling experiments on scaffold-based subsets of an ~83M-molecule dataset (PM6), using GNNs and RDKit.</li>
             <li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D), and externally validated drug-response models on an independent human-sarcoma cohort (Pan-Sarcoma program): drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li>
             <li>Designed and built an LLM-based proteomics auto-insight system (FastAPI, Next.js, LangChain with GPT-4o/Gemini; Enrichr and STRING analysis, automatic PDF reports, Q&amp;A on results); ran in-house for about nine months. Also prototyped passing model predictions and SHAP attributions to the agent for interpretation.</li>
             <li>Planned and ran OMIXAI's entry in the Arc Institute Virtual Cell Challenge, from approach to experiments (predicting CRISPR-knockdown response in pluripotent stem cells).</li>
-            <li>Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released); ran about half of the experiments, including the baseline comparisons.</li>
+            <li>Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released); designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the baseline comparisons.</li>
             <li>Co-authored the G2L paper (AAAI 2026 Workshop W3PHIAI; accepted paper, oral presentation by a co-author) and a 2026 spatial-proteomics preprint on triple-negative breast cancer.</li>
             
           </ul></details></div>
@@ -778,7 +778,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">Preprint</span> <span class="meta-unit">2026</span> <span class="meta-unit">Under review</span> <span class="meta-unit"><span class="term">Co-first</span> author †</span></span>
           <h3><a href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">MoSPR: <span class="term">Histology-to-Gene</span> Expression Prediction with <span class="term">Morpho-Spatial</span> Macrostates and <span class="term">Low-Rank</span> Molecular Programs</a></h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: about half of the experiments, including the comparisons against the 14 baselines, shared with the other co-first author, plus part of the appendix and copy-editing. The idea and main text were led by the first and corresponding author.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: I designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the comparisons against the 14 baselines, shared with the other co-first author; I also wrote part of the appendix and copy-edited. The idea and main text were led by the first and corresponding author.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">arXiv ↗</a>
           <a class="go" href="https://github.com/Radisen-Panthera/MoSPR" target="_blank" rel="noopener">Code ↗</a>
@@ -899,6 +899,8 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     </div>
   </section>
 
+  
+
 
 
   <!-- EDUCATION -->
@@ -998,7 +1000,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span>Geongyu Lee · Seoul, Korea</span>
-  <span class="upd">LAST UPDATED 2026-11-23</span>
+  <span class="upd">LAST UPDATED 2026-11-30</span>
 </footer>
 
 </body>
