@@ -430,7 +430,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <a class="m" href="#experience">経歴</a>
       <a href="#projects">プロジェクト</a>
       <a class="m" href="#publications">論文</a>
-      <a href="#conferences">学会発表</a>
+      <a href="#conferences">学会発表</a><a href="#games">ゲーム</a>
       <a href="#education">学歴</a>
       <a class="m" href="#contact">連絡先</a>
     </nav>
@@ -915,6 +915,47 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     </div>
   </section>
 
+  <section class="block" id="games"><!-- general version only -->
+    <div class="head"><h2>ゲーム</h2><span class="note">企画からデプロイまで一人で手がけたWebゲームとチームプロジェクト</span></div>
+    <div class="grid"><article class="card with-figure">
+        <a class="card-fig" href="/assets/game_sovereign.jpg" target="_blank" rel="noopener"><img src="/assets/game_sovereign.jpg" alt="SOVEREIGN: choosing a nation on the fantasy map" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">個人制作 · Webゲーム · LLM + ルールエンジン</div>
+          <h3>SOVEREIGN：AI参謀と進めるターン制国家経営ゲーム</h3>
+          <div class="tagline"><span class="meta-unit">NVIDIA Nemotron参謀</span> <span class="meta-unit">結果はルールエンジンが判定</span> <a href='https://sovereign-nemotron.vercel.app/' target='_blank' rel='noopener'>プレイ ↗</a></div>
+          <p>地図上で王国・コロニー・現代国家を運営するターン制ゲームです。Nemotronは参謀との対話、自由入力の命令の解釈、プレイ記録に基づくエンディングの脚色を担当し、命令の実行可否・コスト・成否はモデルではなくゲームのルールが判定します。</p>
+        </div>
+      </article>
+
+      <article class="card with-figure">
+        <a class="card-fig" href="/assets/game_underdog.jpg" target="_blank" rel="noopener"><img src="/assets/game_underdog.jpg" alt="Underdog: the 12-space race board with four players" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">個人制作 · オンラインマルチプレイ</div>
+          <h3>アンダードッグ：人とAIが一緒に遊ぶオンラインパーティーボードゲーム</h3>
+          <div class="tagline"><span class="meta-unit">ルームコード · 1〜4人 + AI</span> <span class="meta-unit">Redisでルーム状態を共有</span> <span class="meta-unit">ルールベースのAI</span> <a href='https://project-underdog.vercel.app/online.html' target='_blank' rel='noopener'>プレイ ↗</a></div>
+          <p>12マスのボードで1〜4人のプレイヤーとルールベースのAIが4つの席を埋め、秘密ミッション・アイテム・1対3ミニゲームで順位を競います。ルームコードや招待リンクで参加し、ホストが空席にAIを追加し、ルームの状態はRedisで共有します。AIはゲームのルールに従って動き、外部のAI APIは使いません。</p>
+        </div>
+      </article></div>
+    <details class="fold"><summary>ゲームをもう2つ見る</summary><div class="grid"><article class="card with-figure">
+        <a class="card-fig" href="/assets/game_archival.jpg" target="_blank" rel="noopener"><img src="/assets/game_archival.jpg" alt="The Archival: title screen" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">個人制作 · インタラクティブ推理ビジュアルノベル</div>
+          <h3>記録保管所：記録から事件をたどる推理ビジュアルノベル</h3>
+          <div class="tagline"><span class="meta-unit">全9章 · 共通エンジン1つ</span> <span class="meta-unit">文書ビューア · メモボード · 録音プレーヤー</span> <a href='https://the-archival.vercel.app/' target='_blank' rel='noopener'>プレイ ↗</a></div>
+          <p>1894年のロンドンから現在のリヨンまで、時代と場所の異なるエピソードを一つの共通エンジンで動かします。文書ビューア・メモボード・録音プレーヤーを推理の道具にし、プレイヤーが記録そのものから手がかりを探す作りにしました。ビルド不要の静的サイトです。</p>
+        </div>
+      </article>
+<article class="card with-figure">
+        <a class="card-fig" href="/assets/game_shift.jpg" target="_blank" rel="noopener"><img src="/assets/game_shift.jpg" alt="Shift: stage select on the factory floor" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">チームプロジェクト · GitHub Game Off 2026 · Unity</div>
+          <h3>Shift：箱を折る2.5Dリズムゲーム</h3>
+          <div class="tagline"><span class="meta-unit">音楽をすべて制作 (Suno・電子音)</span> <span class="meta-unit">5ステージの譜面同期</span> <span class="meta-unit">Unity C#</span> <a href='https://rhythm-machine-shift.vercel.app/' target='_blank' rel='noopener'>プレイ ↗</a></div>
+          <p>GitHub Game Off 2026の4人チームの出品作で、拍に合わせて左右のShiftで箱のフタを折り、Spaceでテープを貼るゲームです。私はゲーム音楽をすべてSunoと電子音で制作し、5ステージの譜面を実際の音源の拍に合わせ直し、速くなる・遅くなる区間のノート速度の変化をUnity C#で実装し、ロード画面と結果画面に効果音をつなぎました。</p>
+        </div>
+      </article></div></details>
+  </section>
+
 
 
   <!-- EDUCATION -->
@@ -1014,7 +1055,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span>イ・ゴンギュ · 韓国・ソウル</span>
-  <span class="upd">最終更新 2026-11-23</span>
+  <span class="upd">最終更新 2026-11-30</span>
 </footer>
 
 </body>

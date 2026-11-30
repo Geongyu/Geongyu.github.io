@@ -431,7 +431,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <a class="m" href="#experience" data-ko="경력" data-ja="経歴">Experience</a>
       <a href="#projects" data-ko="프로젝트" data-ja="プロジェクト">Projects</a>
       <a class="m" href="#publications" data-ko="논문" data-ja="論文">Publications</a>
-      <a href="#conferences" data-ko="학회" data-ja="学会発表">Conferences</a>
+      <a href="#conferences" data-ko="학회" data-ja="学会発表">Conferences</a><a href="#games" data-variant="general" data-ko="게임" data-ja="ゲーム">Games</a>
       <a href="#education" data-ko="학력" data-ja="学歴">Education</a>
       <a class="m" href="#contact" data-ko="연락처" data-ja="連絡先">Contact</a>
     </nav>
@@ -916,6 +916,47 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     </div>
   </section>
 
+  <section class="block" id="games" data-variant="general"><!-- general version only -->
+    <div class="head"><h2 data-ko="게임" data-ja="ゲーム">Games</h2><span class="note" data-ko="혼자 기획부터 배포까지 해 본 웹게임과 팀 프로젝트" data-ja="企画からデプロイまで一人で手がけたWebゲームとチームプロジェクト">Solo web games, from design to deployment, and one team project</span></div>
+    <div class="grid"><article class="card with-figure">
+        <a class="card-fig" href="/assets/game_sovereign.jpg" target="_blank" rel="noopener"><img src="/assets/game_sovereign.jpg" alt="SOVEREIGN: choosing a nation on the fantasy map" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k" data-ko="개인 작업 · 웹게임 · LLM + 규칙 엔진" data-ja="個人制作 · Webゲーム · LLM + ルールエンジン">Solo · Web game · LLM + rules engine</div>
+          <h3 data-ko="SOVEREIGN: AI 참모와 함께하는 턴제 국가 경영 게임" data-ja="SOVEREIGN：AI参謀と進めるターン制国家経営ゲーム">SOVEREIGN: a turn-based nation-management game with an AI advisor</h3>
+          <div class="tagline" data-ko="&lt;span class=&quot;meta-unit&quot;&gt;NVIDIA Nemotron 참모&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;결과는 규칙 엔진이 정산&lt;/span&gt; &lt;a href=&#x27;https://sovereign-nemotron.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;플레이 ↗&lt;/a&gt;" data-ja="&lt;span class=&quot;meta-unit&quot;&gt;NVIDIA Nemotron参謀&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;結果はルールエンジンが判定&lt;/span&gt; &lt;a href=&#x27;https://sovereign-nemotron.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;プレイ ↗&lt;/a&gt;"><span class="meta-unit">NVIDIA Nemotron advisor</span> <span class="meta-unit">Rules engine settles outcomes</span> <a href="https://sovereign-nemotron.vercel.app/" target="_blank" rel="noopener">play ↗</a></div>
+          <p data-ko="지도 위에서 왕국·콜로니·현대 국가를 운영하는 턴제 게임입니다. Nemotron은 참모 대화, 자유 명령 해석, 플레이 기록을 바탕으로 한 엔딩 각색을 맡고, 명령의 실행 가능 여부와 비용, 성공·실패는 모델이 아니라 게임 규칙이 정산합니다." data-ja="地図上で王国・コロニー・現代国家を運営するターン制ゲームです。Nemotronは参謀との対話、自由入力の命令の解釈、プレイ記録に基づくエンディングの脚色を担当し、命令の実行可否・コスト・成否はモデルではなくゲームのルールが判定します。">Players run a kingdom, a colony or a modern state on a map, turn by turn. Nemotron handles advisor dialogue, turns free-text orders into actions the game allows, and adapts the play record into an ending. Whether an order can run, what it costs and whether it succeeds are decided by the game&#x27;s rules, not by the model.</p>
+        </div>
+      </article>
+
+      <article class="card with-figure">
+        <a class="card-fig" href="/assets/game_underdog.jpg" target="_blank" rel="noopener"><img src="/assets/game_underdog.jpg" alt="Underdog: the 12-space race board with four players" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k" data-ko="개인 작업 · 온라인 멀티플레이" data-ja="個人制作 · オンラインマルチプレイ">Solo · Online multiplayer</div>
+          <h3 data-ko="언더독: 사람과 AI가 함께하는 온라인 파티 보드게임" data-ja="アンダードッグ：人とAIが一緒に遊ぶオンラインパーティーボードゲーム">Underdog: an online party board game for people and bots</h3>
+          <div class="tagline" data-ko="&lt;span class=&quot;meta-unit&quot;&gt;방 코드 · 사람 1~4명 + AI&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;Redis로 방 상태 공유&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;규칙 기반 AI&lt;/span&gt; &lt;a href=&#x27;https://project-underdog.vercel.app/online.html&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;플레이 ↗&lt;/a&gt;" data-ja="&lt;span class=&quot;meta-unit&quot;&gt;ルームコード · 1〜4人 + AI&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;Redisでルーム状態を共有&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;ルールベースのAI&lt;/span&gt; &lt;a href=&#x27;https://project-underdog.vercel.app/online.html&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;プレイ ↗&lt;/a&gt;"><span class="meta-unit">Room codes · 1–4 players + bots</span> <span class="meta-unit">Shared room state on Redis</span> <span class="meta-unit">Rule-based bots</span> <a href="https://project-underdog.vercel.app/online.html" target="_blank" rel="noopener">play ↗</a></div>
+          <p data-ko="12칸 맵에서 사람 1~4명과 규칙 기반 AI가 네 자리를 채워 비밀 미션, 아이템, 1대3 미니게임으로 순위를 다투는 게임입니다. 방 코드나 초대 링크로 참가하고 방장이 빈자리에 AI를 넣으며, 방 상태는 Redis로 공유합니다. AI는 게임 규칙대로 움직이고 외부 AI API를 쓰지 않습니다." data-ja="12マスのボードで1〜4人のプレイヤーとルールベースのAIが4つの席を埋め、秘密ミッション・アイテム・1対3ミニゲームで順位を競います。ルームコードや招待リンクで参加し、ホストが空席にAIを追加し、ルームの状態はRedisで共有します。AIはゲームのルールに従って動き、外部のAI APIは使いません。">Four seats on a 12-space board, filled by one to four people plus rule-based bots; secret missions, items and 1-vs-3 minigames decide the ranking. Players join with a room code or invite link, the host fills empty seats with bots, and room state is shared through Redis. The bots follow the game rules and call no external AI API.</p>
+        </div>
+      </article></div>
+    <details class="fold"><summary data-ko="게임 2개 더 보기" data-ja="ゲームをもう2つ見る">Two more games</summary><div class="grid"><article class="card with-figure">
+        <a class="card-fig" href="/assets/game_archival.jpg" target="_blank" rel="noopener"><img src="/assets/game_archival.jpg" alt="The Archival: title screen" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k" data-ko="개인 작업 · 인터랙티브 추리 비주얼 노벨" data-ja="個人制作 · インタラクティブ推理ビジュアルノベル">Solo · Interactive mystery visual novel</div>
+          <h3 data-ko="기록보관소: 기록물로 사건을 되짚는 추리 비주얼 노벨" data-ja="記録保管所：記録から事件をたどる推理ビジュアルノベル">The Archival: a mystery visual novel series told through records</h3>
+          <div class="tagline" data-ko="&lt;span class=&quot;meta-unit&quot;&gt;9개 장 · 공용 엔진 1개&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;문서 뷰어 · 메모 보드 · 녹음 재생기&lt;/span&gt; &lt;a href=&#x27;https://the-archival.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;플레이 ↗&lt;/a&gt;" data-ja="&lt;span class=&quot;meta-unit&quot;&gt;全9章 · 共通エンジン1つ&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;文書ビューア · メモボード · 録音プレーヤー&lt;/span&gt; &lt;a href=&#x27;https://the-archival.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;プレイ ↗&lt;/a&gt;"><span class="meta-unit">9 chapters · one shared engine</span> <span class="meta-unit">Document viewer · memo board · tape player</span> <a href="https://the-archival.vercel.app/" target="_blank" rel="noopener">play ↗</a></div>
+          <p data-ko="1894년 런던부터 현재의 리옹까지, 시대와 장소가 다른 에피소드를 하나의 공용 엔진으로 돌립니다. 문서 뷰어, 메모 보드, 녹음 재생기를 추리 도구로 만들어 플레이어가 기록물에서 직접 단서를 찾게 했습니다. 빌드 없이 돌아가는 정적 사이트입니다." data-ja="1894年のロンドンから現在のリヨンまで、時代と場所の異なるエピソードを一つの共通エンジンで動かします。文書ビューア・メモボード・録音プレーヤーを推理の道具にし、プレイヤーが記録そのものから手がかりを探す作りにしました。ビルド不要の静的サイトです。">Episodes set in different eras and places, from 1894 London to present-day Lyon, run on one shared engine. The document viewer, memo board and recording player are the deduction tools: players find clues in the records themselves. A static site with no build step.</p>
+        </div>
+      </article>
+<article class="card with-figure">
+        <a class="card-fig" href="/assets/game_shift.jpg" target="_blank" rel="noopener"><img src="/assets/game_shift.jpg" alt="Shift: stage select on the factory floor" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k" data-ko="팀 프로젝트 · GitHub Game Off 2026 · Unity" data-ja="チームプロジェクト · GitHub Game Off 2026 · Unity">Team project · GitHub Game Off 2026 · Unity</div>
+          <h3 data-ko="Shift: 상자를 접는 2.5D 리듬게임" data-ja="Shift：箱を折る2.5Dリズムゲーム">Shift: a 2.5D rhythm game about folding boxes</h3>
+          <div class="tagline" data-ko="&lt;span class=&quot;meta-unit&quot;&gt;음악 전체 제작 (Suno·전자음)&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;5개 스테이지 채보 싱크&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;Unity C#&lt;/span&gt; &lt;a href=&#x27;https://rhythm-machine-shift.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;플레이 ↗&lt;/a&gt;" data-ja="&lt;span class=&quot;meta-unit&quot;&gt;音楽をすべて制作 (Suno・電子音)&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;5ステージの譜面同期&lt;/span&gt; &lt;span class=&quot;meta-unit&quot;&gt;Unity C#&lt;/span&gt; &lt;a href=&#x27;https://rhythm-machine-shift.vercel.app/&#x27; target=&#x27;_blank&#x27; rel=&#x27;noopener&#x27;&gt;プレイ ↗&lt;/a&gt;"><span class="meta-unit">All music (Suno + electronic)</span> <span class="meta-unit">Chart sync for 5 stages</span> <span class="meta-unit">Unity C#</span> <a href="https://rhythm-machine-shift.vercel.app/" target="_blank" rel="noopener">play ↗</a></div>
+          <p data-ko="GitHub Game Off 2026 4인 팀 출품작으로, 박자에 맞춰 좌우 Shift로 상자 날개를 접고 Space로 테이프를 붙이는 게임입니다. 저는 게임 음악 전부를 Suno와 전자음으로 만들고, 다섯 스테이지의 채보를 실제 음원 박자에 다시 맞췄으며, 빠르게·느리게 구간의 노트 속도 변화를 Unity C#으로 구현하고 로딩·결과 화면에 효과음을 연결했습니다." data-ja="GitHub Game Off 2026の4人チームの出品作で、拍に合わせて左右のShiftで箱のフタを折り、Spaceでテープを貼るゲームです。私はゲーム音楽をすべてSunoと電子音で制作し、5ステージの譜面を実際の音源の拍に合わせ直し、速くなる・遅くなる区間のノート速度の変化をUnity C#で実装し、ロード画面と結果画面に効果音をつなぎました。">A four-person team entry for GitHub Game Off 2026: fold the box flaps with Left and Right Shift and tape them with Space, on the beat. I made all of the game&#x27;s music with Suno and electronic sound, re-synced the charts of all five stages to the actual audio, implemented note-speed changes for the speed-up and slow-down sections in Unity C#, and wired sound effects into the loading and results screens.</p>
+        </div>
+      </article></div></details>
+  </section>
+
 
 
   <!-- EDUCATION -->
@@ -1015,7 +1056,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span data-ko="이건규 · 대한민국 서울" data-ja="イ・ゴンギュ · 韓国・ソウル">Geongyu Lee · Seoul, Korea</span>
-  <span class="upd" data-ko="최종 업데이트 2026-11-23" data-ja="最終更新 2026-11-23">LAST UPDATED 2026-11-23</span>
+  <span class="upd" data-ko="최종 업데이트 2026-11-30" data-ja="最終更新 2026-11-30">LAST UPDATED 2026-11-30</span>
 </footer>
 
 </body>
