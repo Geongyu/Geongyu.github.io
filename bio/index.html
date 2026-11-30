@@ -1020,5 +1020,14 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
   <span class="upd">LAST UPDATED 2026-11-30</span>
 </footer>
 
+<!-- Cookie-free visit counts (GoatCounter). Clicks on CV downloads, email and game links are counted as events. -->
+<script>
+document.querySelectorAll('a[href*="/Geongyu_Lee_CV_"], a[href^="mailto:"], #games .tagline a').forEach(function (a) {
+  var u = new URL(a.href, location.href);
+  a.dataset.goatcounterClick = u.protocol === 'mailto:' ? 'email' :
+    u.pathname.indexOf('/Geongyu_Lee_CV_') > -1 ? 'cv-' + u.pathname.split('/').pop() : 'play-' + u.hostname;
+});
+</script>
+<script data-goatcounter="https://gglee.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
