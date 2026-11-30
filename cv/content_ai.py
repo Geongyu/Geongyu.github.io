@@ -60,7 +60,7 @@ AI_EN = {
          "An evidence-based agent that links pre-approval target-binding prediction with post-approval adverse-event monitoring. I built the FlyDiscovery module on NVIDIA BioNeMo NIM (OpenFold3, DiffDock, Boltz-2) and its workbench UI. flygate.kr"),
         ("SOVEREIGN: turn-based strategy game with an LLM advisor", "Solo · web",
          "NVIDIA Nemotron handles advisor dialogue, turns free-text orders into actions the game allows and writes the ending from the play record; a rules engine, not the model, decides whether an order can run, what it costs and whether it succeeds. sovereign-nemotron.vercel.app"),
-        ("Underdog: online party board game", "Solo · web · real-time multiplayer",
+        ("Underdog: online party board game", "Solo build from a friend's idea · web · online multiplayer",
          "Room codes and invite links for 1–4 players, rule-based bots that fill empty seats, and room state shared through Redis. project-underdog.vercel.app"),
     ],
     "education": [
@@ -135,7 +135,7 @@ AI_KO = {
          "약이 나오기 전의 표적 결합 예측과 나온 뒤의 이상사례 감시를 근거 기반 에이전트 하나로 묶었습니다. 저는 NVIDIA BioNeMo NIM(OpenFold3, DiffDock, Boltz-2) 기반 FlyDiscovery 모듈과 워크벤치 UI를 만들었습니다. flygate.kr"),
         ("SOVEREIGN: LLM 참모가 있는 턴제 전략 게임", "개인 작업 · 웹",
          "NVIDIA Nemotron이 참모 대화, 자유 명령 해석, 플레이 기록 기반 엔딩 작성을 맡고, 명령의 실행 가능 여부와 비용, 성공·실패는 모델이 아니라 규칙 엔진이 정합니다. sovereign-nemotron.vercel.app"),
-        ("언더독: 온라인 파티 보드게임", "개인 작업 · 웹 · 실시간 멀티플레이",
+        ("언더독: 온라인 파티 보드게임", "개인 개발(친구 아이디어에서 출발) · 웹 · 온라인 멀티플레이",
          "방 코드와 초대 링크로 1~4명이 참가하고, 빈자리는 규칙 기반 AI가 채우며, 방 상태는 Redis로 공유합니다. project-underdog.vercel.app"),
     ],
     "education": [
@@ -210,7 +210,7 @@ AI_JA = {
          "承認前の標的結合予測と承認後の有害事象監視を、根拠に基づく一つのエージェントにまとめました。私はNVIDIA BioNeMo NIM(OpenFold3、DiffDock、Boltz-2)を使ったFlyDiscoveryモジュールとワークベンチUIを担当しました。flygate.kr"),
         ("SOVEREIGN:LLM参謀のいるターン制戦略ゲーム", "個人制作 · Web",
          "NVIDIA Nemotronが参謀との対話、自由入力の命令の解釈、プレイ記録に基づくエンディングの執筆を担当し、命令の実行可否・コスト・成否はモデルではなくルールエンジンが判定します。sovereign-nemotron.vercel.app"),
-        ("アンダードッグ:オンラインパーティーボードゲーム", "個人制作 · Web · リアルタイムマルチプレイ",
+        ("アンダードッグ:オンラインパーティーボードゲーム", "個人開発(友人のアイデアから出発) · Web · オンラインマルチプレイ",
          "ルームコードと招待リンクで1〜4人が参加し、空席はルールベースのAIが埋め、ルームの状態はRedisで共有します。project-underdog.vercel.app"),
     ],
     "education": [
