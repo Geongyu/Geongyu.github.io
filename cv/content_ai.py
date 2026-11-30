@@ -82,6 +82,7 @@ AI_EN = {
     "service": [
         ("Reviewer, ML4H 2026 (Machine Learning for Health)", "2026"),
         ("AI Career &amp; Project Mentor, Codeit", "2025 – Present · 30+ mentees 1:1 · 8+ project teams across 3 cohorts"),
+        ("Research member (Runner), Falsify, Pseudo Lab Season 13", "Oct 2026 – Jan 2027 (ongoing) · red-vs-blue benchmark for verifying scientific papers · built the pilot problem set, wrote 11 guide posts"),
         ("Research member, AutoBioX, Pseudo Lab Season 12", "2026 · 2 studies at BIOINFO/GIW ISCB-Asia 2026 (co-first &amp; corresponding author on one)"),
         ("Co-author, two Korean e-books on AI drug discovery (BOOKK)", "2026 · wrote the AI and math parts"),
     ],
@@ -156,6 +157,7 @@ AI_KO = {
     "service": [
         ("ML4H 2026(Machine Learning for Health) 리뷰어", "2026"),
         ("코드잇 AI 커리어·프로젝트 멘토", "2025 – 현재 · 1:1 멘토링 30명 이상 · 3개 기수 프로젝트 팀 8개 이상"),
+        ("가짜연구소 13기 Falsify 연구원(러너)", "2026.10 – 2027.01(진행 중) · 논문 검증용 레드팀·블루팀 벤치마크 · 파일럿 문제 제작, 가이드 글 11편 작성"),
         ("가짜연구소 12기 AutoBioX 연구원", "2026 · BIOINFO/GIW ISCB-Asia 2026 연구 2편(1편 공동 제1저자·교신저자)"),
         ("AI 신약개발 전자책 2권 공저(BOOKK)", "2026 · AI·수학 파트 집필"),
     ],
@@ -230,6 +232,7 @@ AI_JA = {
     "service": [
         ("ML4H 2026(Machine Learning for Health)査読者", "2026"),
         ("Codeit AIキャリア・プロジェクトメンター", "2025 – 現在 · 1対1メンタリング30名以上 · 3期にわたり8チーム以上を指導"),
+        ("Pseudo Lab シーズン13 Falsify 研究メンバー(ランナー)", "2026年10月 – 2027年1月(進行中) · 論文検証のためのレッドチーム対ブルーチームのベンチマーク · パイロット問題の作成、ガイド記事11本を執筆"),
         ("Pseudo Lab シーズン12 AutoBioX 研究メンバー", "2026 · BIOINFO/GIW ISCB-Asia 2026 で2件(うち1件は共同筆頭・責任著者)"),
         ("AI創薬に関する韓国語電子書籍2冊の共著(BOOKK)", "2026 · AI・数学パートを執筆"),
     ],

@@ -142,6 +142,30 @@ def apply_variant(s, keep):
     return "".join(out)
 
 
+SKIP = re.compile(r'<([a-zA-Z][a-zA-Z0-9]*)(?=[^>]*\sdata-skip-lang="([^"]*)")')
+
+
+def drop_lang(s, lang):
+    """Drop elements whose data-skip-lang lists `lang` (e.g. data-skip-lang="ko"); strip the mark elsewhere."""
+    out, pos = [], 0
+    while True:
+        m = SKIP.search(s, pos)
+        if not m:
+            out.append(s[pos:]); break
+        tag, langs = m.group(1), m.group(2).split()
+        _, _, after = parse_start_tag(s, m.start())
+        if lang in langs:
+            _, end = find_matching_end(s, tag, after)
+            # also swallow the indentation and newline the element sat on
+            ls = s.rfind("\n", 0, m.start())
+            start = ls if s[ls + 1:m.start()].strip() == "" else m.start()
+            out.append(s[pos:start]); pos = end
+        else:
+            out.append(s[pos:m.start()] + s[m.start():after].replace(f' data-skip-lang="{m.group(2)}"', ""))
+            pos = after
+    return "".join(out)
+
+
 def bio_sort(s):
     """Inside each data-bio-sort container, reorder the children that carry data-bio-order."""
     pos = 0
@@ -184,7 +208,7 @@ BIO = {
 
 
 def build_bio(src):
-    s = apply_variant(src, "bio")
+    s = drop_lang(apply_variant(src, "bio"), "en")
     s = bio_sort(s)
     s = strip_variant_marks(s, bio=True)
     s = re.sub(r'\sdata-(?:ko|ja)="[^"]*"', "", s)
@@ -262,7 +286,7 @@ def main():
             print(f"sitemap.xml ← lastmod {upd.group(1)}")
     general = strip_variant_marks(apply_variant(src, "general"))
     for lang, m in META.items():
-        body, n = localise_body(general, lang)
+        body, n = localise_body(drop_lang(general, lang), lang)
         page = localise_head(body, m)
         assert "data-ko=" not in page and "data-ja=" not in page, "leftover data-* attributes"
         assert 'src="assets/' not in page and 'href="assets/' not in page, "relative asset path"

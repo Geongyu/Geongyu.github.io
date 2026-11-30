@@ -144,7 +144,7 @@ EN = {
     ],
     "h_service": 'Community &amp; Service',
     "service": [
-        ('Research member, AutoBioX, Pseudo Lab Season 12', '2026 · 2 studies at BIOINFO/GIW ISCB-Asia 2026, 1 also at ML4H 2026 Findings'),
+        ('Research member, Pseudo Lab', 'Season 12 AutoBioX (2 studies at BIOINFO/GIW ISCB-Asia 2026) · Season 13 Falsify (ongoing)'),
         ('Reviewer, ML4H 2026 (Machine Learning for Health)', '2026'),
         ('AI Career &amp; Project Mentor, Codeit', '2025 – Present · part-time · 30+ mentees 1:1, 8+ project teams across 3 cohorts'),
         ('Co-author, two Korean e-books on AI drug discovery (BOOKK)', '2026 · wrote the AI and math parts'),
@@ -231,6 +231,7 @@ KO = {
     ],
     "h_service": '학술·커뮤니티 활동',
     "service": [
+        ("가짜연구소 13기 Falsify 연구원(러너)", "2026.10 – 2027.01(진행 중) · 논문 검증용 레드팀·블루팀 벤치마크 · 파일럿 문제 제작, 가이드 글 11편 작성"),
         ('가짜연구소(Pseudo Lab) 12기 AutoBioX(AI Agents for End-to-End Bio Research) 연구 멤버(러너)', '2026 · 수료 · 연구 2편 <span class="nw">BIOINFO/GIW ISCB-Asia 2026</span> 채택, 이후 1편 ML4H 2026 Findings 채택'),
         ('ML4H(Machine Learning for Health Symposium) 리뷰어', '2026'),
         ('코드잇 AI 커리어·프로젝트 멘토', '2025 – 현재 · 파트타임 · 멘티 30명 이상 1:1 멘토링, 3개 기수 프로젝트 팀 8개 이상 지도'),
@@ -318,6 +319,7 @@ JA = {
     ],
     "h_service": 'コミュニティ・学術貢献',
     "service": [
+        ("Pseudo Lab シーズン13 Falsify 研究メンバー(ランナー)", "2026 – 進行中 · 論文検証ベンチマーク · パイロット問題作成、ガイド記事11本"),
         ('Pseudo Lab シーズン12「AutoBioX: AI Agents for End-to-End Bio Research」研究メンバー(ランナー)', '2026 · 修了 · 研究2件が<span class="nw">BIOINFO/GIW ISCB-Asia 2026</span>に採択、その後1件がML4H 2026 Findingsに採択'),
         ('ML4H 2026(Machine Learning for Health Symposium)査読者', '2026'),
         ('AIキャリア・プロジェクトメンター(Codeit)', '2025 – 現在 · 非常勤 · メンティー30名以上への1対1メンタリング、3期にわたり8チーム以上のプロジェクトを指導'),
