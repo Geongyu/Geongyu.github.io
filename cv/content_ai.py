@@ -140,7 +140,7 @@ AI_KO = {
     "education": [
         ("서울과학기술대학교(SeoulTech) · 데이터사이언스 석사", "2019 – 2021",
          "지도교수: 황상흠 · 석사 논문: 분할 모델을 위한 특징 단위 대조 손실"),
-        ("대전대학교 · 정보보안학과 학사", "2012 – 2019", ""),
+        ("대전대학교 · 정보보안학과 학사", "2012 – 2019", "2018 ICT 학점연계 현장실습: 아이렉스넷(대전, IoT 기업) 제품 앱 QA/QC(2018.03 – 06)"),
     ],
     "skills": [
         ("ML &amp; LLM", "PyTorch, HuggingFace, PEFT / LoRA, DDP / FSDP, LangChain, GPT / Gemini / Claude API, 멀티 에이전트 워크플로"),
