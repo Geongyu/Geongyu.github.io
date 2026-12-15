@@ -106,7 +106,7 @@ EN = {
         ("Deep Bio", "Mar 2021 – Jan 2025", "AI Researcher · Seoul", [
             "First-authored a two-hospital study (n=125) predicting Oncotype DX recurrence-score risk groups from H&amp;E slides alone (Scientific Reports 2025; sensitivity 0.86 / 0.75 / 0.53 for low / intermediate / high risk). Built a WSI pipeline that processed 500+ slides.",
             "Developed a lymph-node metastasis detection model and, with the Deep Bio team, the glomerular segmentation model for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track). Co-authored the challenge report (Medical Image Analysis, 2026).",
-            "Led prostate metastasis and recurrence-risk modeling, incl. lymph-node metastasis detection (unpublished).",
+            "Developed prostate metastasis and recurrence-risk models, incl. lymph-node metastasis detection (unpublished).",
             "Contributed to pre-deployment model validation and regulatory documentation for a medical-AI product submitted to Korea's MFDS; built Docker server automation and ran DDP/FSDP training.",
         ]),
         ("Nuricon", "2021", "Intern · Pangyo", [
@@ -192,7 +192,7 @@ KO = {
         ("딥바이오", "2021.03 – 2025.01", "AI 리서처 · 서울", [
             "H&amp;E 슬라이드만으로 Oncotype DX 재발 점수 위험군을 예측한 2개 병원 125례 연구 제1저자(Scientific Reports 2025, 저·중·고위험군 민감도 0.86 / 0.75 / 0.53), WSI 500장 이상 처리 파이프라인 구축",
             "림프절 전이 검출 모델 개발, 팀원들과 KPIs 2024 챌린지 사구체 분할 모델 개발(전체 슬라이드 트랙 2위, MICCAI 2024), 챌린지 결과 논문(Medical Image Analysis, 2026) 공저자",
-            "전립선암 전이·재발 위험 모델링 프로젝트 주도(림프절 전이 모델 포함, 사내·미발표)",
+            "전립선암 전이·재발 위험 모델 개발 담당(림프절 전이 모델 포함, 사내·미발표)",
             "AACR(2022, 2023)·USCAP(2022)에서 유방암 병리 AI 연구 제1저자 발표, 췌장암·유방암 생존 예측 포스터 공저자",
             "식약처(MFDS) 인허가를 신청한 의료 AI 제품의 출시 전 모델 검증과 인허가 문서 작성에 참여, Docker 기반 사내 서버 자동화 도구 개발, DDP/FSDP 분산 학습 운용",
         ]),
@@ -280,7 +280,7 @@ JA = {
         ("Deep Bio", "2021.03 – 2025.01", "AIリサーチャー · ソウル", [
             "H&amp;E画像のみからOncotype DX再発スコアのリスク群を予測した2施設・125例の研究の筆頭著者(Scientific Reports 2025、<span class=\"nw\">低・中・高リスクの感度</span> 0.86 / 0.75 / 0.53)。WSIパイプラインを構築し、500枚以上のスライドを処理",
             "リンパ節転移検出モデルの開発、Deep BioチームでのKPIs 2024チャレンジ向け糸球体セグメンテーションモデルの開発(WSIレベル部門2位、MICCAI&nbsp;2024)。チャレンジ報告論文(Medical Image Analysis、2026)の共著者",
-            "前立腺がんの転移・再発リスクモデリングのプロジェクトを主導(リンパ節転移モデルを含む、社内・未発表)",
+            "前立腺がんの転移・再発リスクモデルの開発を担当(リンパ節転移モデルを含む、社内・未発表)",
             "AACR(2022、2023)・USCAP(2022)で乳がん病理AI研究を筆頭著者として発表。膵臓がん・乳がん生存予測ポスターの共著者",
             "MFDSに承認申請された医療AI製品の実運用前検証と申請文書作成に貢献、Dockerによるサーバー自動化とDDP/FSDP分散学習",
         ]),

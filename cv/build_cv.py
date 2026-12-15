@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Render Geongyu Lee's CV to PDF in three languages.
 
-    python -B cv/build_cv.py [outdir]
+    python -B cv/build_cv.py [outdir] [EDITION ...]
 
-Produces Geongyu_Lee_CV_{EN,KO,JA}.pdf from content.py + cv.css.
+Produces the pathology (content.py) and general-AI (content_ai.py) editions by default.
+Name editions to build only those, e.g. MED_KO (content_med.py, application-only).
 
 Engines, in order:
   1. WeasyPrint, when it can be imported.
@@ -23,6 +24,8 @@ import subprocess
 
 from content import EDITIONS, PUBS, SCHOLAR
 from content_ai import EDITIONS_AI
+from content_med import EDITIONS_MED
+from content_res import EDITIONS_RES
 
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -109,7 +112,8 @@ def render_html(d, inline_css=None):
         scholar = html.escape(d.get("scholar", SCHOLAR))
         a(f'<h2><span>{d["h_pubs"]}</span><span class="scholar"><a href="{scholar}">{d["scholar_note"]}</a></span></h2>')
         ids = d.get("pub_ids") or range(1, len(PUBS) + 1)
-        for i, (title, venue, extra) in enumerate((PUBS[k - 1] for k in ids), 1):
+        pubs = d.get("pubs") or [PUBS[k - 1] for k in ids]
+        for i, (title, venue, extra) in enumerate(pubs, 1):
             extra = extra[d["lang"]] if isinstance(extra, dict) else extra
             # a short extra stays on one line; a long one breaks only between segments
             if not extra:
@@ -157,8 +161,9 @@ def render_html(d, inline_css=None):
         a("<section>")
         a(f'<h2>{d["h_edu"]}</h2>')
         for title, when, desc in d["education"]:
+            d_html = f'<div class="d">{desc}</div>' if desc else ""
             a(f'<div class="item"><div class="h edu"><span>{title}</span><span class="when">{when}</span></div>'
-              f'<div class="d">{desc}</div></div>')
+              f'{d_html}</div>')
         a("</section>")
         return p
     sections["edu"] = _edu
@@ -287,7 +292,14 @@ def main():
     else:
         print("engine: WeasyPrint")
 
-    for code, d in {**EDITIONS, **EDITIONS_AI}.items():
+    # Extra arguments name editions to build (e.g. MED_KO); by default only the site editions.
+    every = {**EDITIONS, **EDITIONS_AI, **EDITIONS_MED, **EDITIONS_RES}
+    codes = sys.argv[2:] or [*EDITIONS, *EDITIONS_AI]
+    unknown = [c for c in codes if c not in every]
+    if unknown:
+        sys.exit(f"unknown edition(s): {unknown}; choose from {sorted(every)}")
+    for code in codes:
+        d = every[code]
         out = outdir / f"Geongyu_Lee_CV_{code}.pdf"
         html_path = WORKDIR / f"cv_{code}.html"
         html = render_html(d, inline_css=css_text)

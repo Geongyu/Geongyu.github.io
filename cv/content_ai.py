@@ -49,7 +49,7 @@ AI_EN = {
             "Built a multi-site whole-slide-image pipeline that processed 500+ slides; ran DDP/FSDP distributed training and built Docker-based server automation.",
             "Contributed to pre-deployment model validation and regulatory documentation for a medical-AI product submitted to Korea's MFDS.",
             "First-authored a two-hospital study (n=125) predicting Oncotype DX recurrence-score risk groups from H&amp;E slides alone (Scientific Reports 2025).",
-            "Built the glomerular segmentation model with the Deep Bio team for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track); co-authored the challenge report (Medical Image Analysis, 2026). Led prostate metastasis and recurrence-risk modeling.",
+            "Built the glomerular segmentation model with the Deep Bio team for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track); co-authored the challenge report (Medical Image Analysis, 2026). Developed prostate metastasis and recurrence-risk models.",
         ]),
         ("Nuricon", "2021", "Intern · Pangyo", [
             "Built a parking-lot fire-detection AI system.",
@@ -124,7 +124,7 @@ AI_KO = {
             "WSI 500장 이상을 처리하는 다기관 파이프라인 구축, DDP/FSDP 분산 학습 운용, Docker 기반 서버 자동화 도구 개발",
             "식약처(MFDS) 인허가를 신청한 의료 AI 제품의 출시 전 모델 검증과 인허가 문서 작성에 참여",
             "H&amp;E 슬라이드만으로 Oncotype DX 재발 점수 위험군을 예측한 2개 병원 125례 연구 제1저자(Scientific Reports 2025)",
-            "팀원들과 KPIs 2024 챌린지 사구체 분할 모델 개발(MICCAI 2024, 전체 슬라이드 트랙 2위), 챌린지 결과 논문(Medical Image Analysis, 2026) 공저자. 전립선암 전이·재발 위험 모델링 주도",
+            "팀원들과 KPIs 2024 챌린지 사구체 분할 모델 개발(MICCAI 2024, 전체 슬라이드 트랙 2위), 챌린지 결과 논문(Medical Image Analysis, 2026) 공저자. 전립선암 전이·재발 위험 모델 개발 담당",
         ]),
         ("누리콘", "2021", "인턴 · 판교", [
             "주차장 화재 감지 AI 시스템 개발",
@@ -140,7 +140,7 @@ AI_KO = {
     ],
     "education": [
         ("서울과학기술대학교(SeoulTech) · 데이터사이언스 석사", "2019 – 2021",
-         "지도교수: 황상흠 · 석사 논문: 분할 모델을 위한 특징 단위 대조 손실"),
+         "지도교수: 황상흠 · 석사 논문: 「영역분할 모델 성능향상을 위한 대조적 손실함수의 활용」"),
         ("대전대학교 · 정보보안학과 학사", "2012 – 2019", "2018 ICT 학점연계 현장실습: 아이렉스넷(대전, IoT 기업) 제품 앱 QA/QC(2018.03 – 06)"),
     ],
     "skills": [
@@ -199,7 +199,7 @@ AI_JA = {
             "500枚以上のWSIを処理する多施設パイプラインを構築、DDP/FSDP分散学習を運用、Dockerベースのサーバー自動化ツールを開発",
             "韓国MFDSに承認申請した医療AI製品の出荷前モデル検証と申請文書の作成に参加",
             "H&amp;Eスライドのみで Oncotype DX 再発スコアのリスク群を予測した2施設125例の研究の筆頭著者(Scientific Reports 2025)",
-            "チームでKPIs 2024チャレンジの糸球体セグメンテーションモデルを開発(MICCAI 2024、WSIレベル部門2位)、チャレンジ報告論文(Medical Image Analysis, 2026)共著。前立腺がんの転移・再発リスクモデリングを主導",
+            "チームでKPIs 2024チャレンジの糸球体セグメンテーションモデルを開発(MICCAI 2024、WSIレベル部門2位)、チャレンジ報告論文(Medical Image Analysis, 2026)共著。前立腺がんの転移・再発リスクモデルの開発を担当",
         ]),
         ("Nuricon", "2021年", "インターン · 板橋(パンギョ)", [
             "駐車場の火災検知AIシステムを開発",
