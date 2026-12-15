@@ -506,14 +506,11 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="what">
           <h3>AI Researcher</h3>
           <div class="sub">Cross-modal learning · Multi-omics · Drug response</div>
-          <ul><li>Technical lead for multi-omics R&amp;D that combines proteomics, RNA and H&amp;E for drug-response prediction in an 8-person team (4 proteomics, 4 AI), including LoRA/PEFT fine-tuning of proteomic foundation models. In external validation on an independent human-sarcoma cohort, drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li><li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D); planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; designed the evaluation protocol and chose the comparison models following CPNN, and ran about half of the experiments); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Built an LLM-based proteomics auto-insight system with Enrichr and STRING analysis (deployed in-house, ~9 months), a prototype that interprets model predictions and SHAP attributions, and a data-transfer system with a partner company.</li></ul>
+          <ul><li>Technical lead for multi-omics R&amp;D that combines proteomics, RNA and H&amp;E for drug-response prediction in an 8-person team (4 proteomics, 4 AI), including LoRA/PEFT fine-tuning of proteomic foundation models. In external validation on an independent human-sarcoma cohort, drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li><li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D); planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; designed the evaluation protocol and chose the comparison models following CPNN, and ran about half of the experiments); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Built an LLM-based proteomics auto-insight system with Enrichr and STRING analysis that cut one analysis from about a week of manual work to 1–2 hours (deployed in-house, ~9 months), a prototype that interprets model predictions and SHAP attributions, and a data-transfer system with a partner company.</li></ul>
         <details class="project-detail"><summary>Details</summary><ul>
-            <li>Technical lead for R&amp;D on a multi-omics model that combines proteomics and RNA with H&amp;E pathology to predict drug response (in progress).</li>
             <li>Built a proteomics foundation-model corpus and fine-tuned models with LoRA/PEFT.</li>
             <li>Reproduced a published molecular foundation model (MiniMol) end-to-end, including pretraining, and ran pretraining-data scaling experiments on scaffold-based subsets of an ~83M-molecule dataset (PM6), using GNNs and RDKit.</li>
-            <li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D), and externally validated drug-response models on an independent human-sarcoma cohort (Pan-Sarcoma program): drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li>
-            <li>Designed and built an LLM-based proteomics auto-insight system (FastAPI, Next.js, LangChain with GPT-4o/Gemini; Enrichr and STRING analysis, automatic PDF reports, Q&amp;A on results); ran in-house for about nine months. Also prototyped passing model predictions and SHAP attributions to the agent for interpretation.</li>
-            <li>Planned and ran OMIXAI's entry in the Arc Institute Virtual Cell Challenge, from approach to experiments (predicting CRISPR-knockdown response in pluripotent stem cells).</li>
+            <li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D), and externally validated drug-response models on an independent human-sarcoma cohort (Pan-Sarcoma program): drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li>
             <li>Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released); designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the baseline comparisons.</li>
             <li>Co-authored the G2L paper (AAAI 2026 Workshop W3PHIAI; accepted paper, oral presentation by a co-author) and a 2026 spatial-proteomics preprint on triple-negative breast cancer.</li>
             
@@ -524,18 +521,17 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="what">
           <h3>AI Researcher</h3>
           <div class="sub">Computational pathology · Model validation for an MFDS submission</div>
-          <ul><li>Built WSI pipelines and breast-cancer recurrence models for a two-hospital study.</li><li>Developed lymph-node metastasis detection and glomerular segmentation models.</li><li>Led prostate-cancer metastasis and recurrence-risk modeling (internal, unpublished).</li><li>Contributed to model validation and regulatory documentation for an MFDS submission, and built Docker-based server-automation tools.</li></ul>
+          <ul><li>Built WSI pipelines and breast-cancer recurrence models for a two-hospital study.</li><li>Developed lymph-node metastasis detection and glomerular segmentation models.</li><li>Developed prostate-cancer metastasis and recurrence-risk models (internal, unpublished).</li><li>Contributed to model validation and regulatory documentation for an MFDS submission, and built Docker-based server-automation tools.</li></ul>
         <details class="project-detail"><summary>Details</summary><ul>
             <li>First-authored a two-hospital breast-cancer recurrence study (Scientific Reports 2025). Built a WSI pipeline that processed 500+ slides.</li>
-            <li>Developed a lymph-node metastasis detection model and, with the Deep Bio team, the glomerular segmentation model for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track). Co-authored the challenge report (Medical Image Analysis, 2026).</li>
-            <li>Led prostate metastasis and recurrence-risk modeling projects, including lymph-node metastasis detection (internal, unpublished).</li>
+            <li>With the Deep Bio team, developed the glomerular segmentation model for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track). Co-authored the challenge report (Medical Image Analysis, 2026).</li>
             <li>Presented breast-cancer pathology AI work as first author at AACR (2022, 2023) and USCAP (2022). Co-authored posters on survival prediction in pancreatic and breast cancer.</li>
             <li>Ran DDP/FSDP distributed training for pathology models.</li>
             
           </ul></details></div>
       </div>
       <div class="role-row">
-        <div class="when"><span class="co">Nuricon</span>2021<br><span class="loc">Pangyo</span></div>
+        <div class="when"><span class="co">Nuricon</span><span>2021</span><br><span class="loc">Pangyo</span></div>
         <div class="what">
           <h3>Intern</h3>
           <div class="sub">Computer vision</div>
@@ -563,7 +559,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="k">OMIXAI · International collaboration · National Cancer Center Korea</div>
           <h3><span class="term">Pan-Sarcoma</span>: Drug response in human and canine tumors</h3>
           <div class="tagline"><span class="meta-unit">Participating researcher</span> <span class="meta-unit"><span class="term">2025–2028</span></span> <span class="meta-unit">Ongoing; results not yet public</span></div>
-          <p>The <span class="term">Pan-Sarcoma</span> proteogenomic profiling program runs as two parallel studies: human sarcoma with Kyung Hee Univ. Medical Center, and canine tumors with Konkuk Univ. College of Veterinary Medicine and an overseas cancer center. In external validation on an independent human-sarcoma cohort, drug-level ranking held at a moderate level, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms. In the canine study, we combine proteomics, H&amp;E images and RNA provided by the partner institutions to predict drug response and study molecular characteristics. The dataset began with sarcoma and now covers multiple cancer types.</p>
+          <p>The <span class="term">Pan-Sarcoma</span> proteogenomic profiling program runs as two parallel studies: human sarcoma with Kyung Hee Univ. Medical Center, and canine tumors with Konkuk Univ. College of Veterinary Medicine and an overseas cancer center. In external validation on an independent human-sarcoma cohort, drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms. In the canine study, we combine proteomics, H&amp;E images and RNA provided by the partner institutions to predict drug response and study molecular characteristics. The dataset began with sarcoma and now covers multiple cancer types.</p>
         </div>
       </article>
 
@@ -575,7 +571,6 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <p>Developed a <span class="term">drug-recommendation</span> algorithm for canine cancer, intended for a clinical decision support system. Planned and ran OMIXAI's entry in the Arc Institute Virtual Cell Challenge (predicting <span class="term">CRISPR-knockdown</span> response in pluripotent stem cells).</p>
         </div>
       </article>
-
       <article class="card">
         <div class="card-body">
           <div class="k">Multi-omics · OMIXAI</div>
@@ -603,6 +598,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <p>1st place (team of 5) at the NVIDIA Agentic AI Hackathon 2026, run with FAST CAMPUS, after reaching the top-5 final. It links <span class="term">pre-market</span> target binding (FlyDiscovery) and <span class="term">post-market</span> <span class="term">adverse-event</span> surveillance (FlyVigilance) in one agent. I built the FlyDiscovery module and its <span class="term">discovery-workbench</span> UI. The module runs structure prediction, docking and <span class="term">binding-affinity</span> scoring with BioNeMo NIM (OpenFold3, DiffDock, <span class="term">Boltz-2</span>).</p>
         </div>
       </article>
+
 
       <article class="card">
         <div class="card-body">
@@ -781,7 +777,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">Preprint</span> <span class="meta-unit">2026</span> <span class="meta-unit">Under review</span> <span class="meta-unit"><span class="term">Co-first</span> author †</span></span>
           <h3><a href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">MoSPR: <span class="term">Histology-to-Gene</span> Expression Prediction with <span class="term">Morpho-Spatial</span> Macrostates and <span class="term">Low-Rank</span> Molecular Programs</a></h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: I designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the comparisons against the 14 baselines, shared with the other co-first author; I also wrote part of the appendix and copy-edited. The idea and main text were led by the first and corresponding author.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: I designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the comparisons against the 14 baselines, shared with the other co-first author; I also wrote part of the appendix and copy-edited.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">arXiv ↗</a>
           <a class="go" href="https://github.com/Radisen-Panthera/MoSPR" target="_blank" rel="noopener">Code ↗</a>
@@ -1017,7 +1013,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span>Geongyu Lee · Seoul, Korea</span>
-  <span class="upd">LAST UPDATED 2026-11-30</span>
+  <span class="upd">LAST UPDATED 2026-12-15</span>
 </footer>
 
 <!-- Cookie-free visit counts (GoatCounter). Clicks on CV downloads, email and game links are counted as events. -->
