@@ -462,7 +462,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     <div class="ledger" aria-label="Selected publications">
       <div class="ledger-h"><span>Selected research</span></div>
       <a class="pub" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener"><span class="pub-fig"><img src="/assets/thumb_mospr.jpg" alt="" width="64" height="64"></span><span class="t">MoSPR: Gene expression from tissue images, decomposable by region</span><span class="v first"><span class="meta-unit">2026</span> <span class="meta-unit">Preprint</span> <span class="meta-unit"><span class="term">Co-first</span> author</span></span></a>
-      <a class="pub" href="#molecular-substitution"><span class="pub-fig"><img src="/assets/thumb_giw.jpg" alt="" width="64" height="64"></span><span class="t">When an accurate model still cannot replace a molecular test</span><span class="v first"><span class="meta-unit">BIOINFO/GIW ISCB-Asia 2026</span> <span class="meta-unit">Accepted poster</span> <span class="meta-unit"><span class="term">Co-first</span> &amp; corresponding author</span></span></a>
+      <a class="pub" href="#molecular-substitution"><span class="pub-fig"><img src="/assets/thumb_giw.jpg" alt="" width="64" height="64"></span><span class="t">When an accurate model still cannot replace a molecular test</span><span class="v first"><span class="meta-unit">BIOINFO/GIW ISCB-Asia 2026</span> <span class="meta-unit">Poster</span> <span class="meta-unit"><span class="term">Co-first</span> &amp; corresponding author</span></span></a>
       <a class="pub" href="https://www.nature.com/articles/s41598-025-16679-x" target="_blank" rel="noopener"><span class="pub-fig"><img src="/assets/thumb_breast.jpg" alt="" width="64" height="64"></span><span class="t">Molecular-test risk groups from H&amp;E alone, validated at two hospitals</span><span class="v first"><span class="meta-unit">Scientific Reports 2025</span> <span class="meta-unit">First author</span></span></a>
       
 
@@ -494,7 +494,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
   <!-- STRENGTHS -->
   <section class="block" id="strengths">
     <div class="head"><h2>What I bring to a team</h2></div>
-    <div class="about"><div class="aside bring"><ul><li><strong>Pathology AI and regulatory validation.</strong> Developed breast, prostate and lymph-node pathology models with FSDP/DDP distributed training (Deep Bio), and contributed to model validation and documentation for an MFDS regulatory submission.</li><li><strong>Multi-site WSI and multi-omics pipelines.</strong> Built multi-site WSI pipelines handling 500+ slides, a data-transfer system with a partner company, and an LLM-based proteomics auto-insight system deployed in-house for about nine months.</li><li><strong>Scientific rigor and peer review.</strong> Co-first, corresponding and presenting author at GIW 2026 and reviewer for ML4H 2026; mentored 30+ early-career people at Codeit.</li></ul></div></div>
+    <div class="about"><div class="aside bring"><ul><li><strong>Pathology AI and regulatory validation.</strong> Developed breast, prostate and lymph-node pathology models with FSDP/DDP distributed training (Deep Bio), and contributed to model validation and documentation for an MFDS regulatory submission.</li><li><strong>Multi-site WSI and multi-omics pipelines.</strong> Built multi-site WSI pipelines handling 500+ slides and an LLM-based proteomics auto-insight system deployed in-house for about nine months.</li><li><strong>Scientific rigor and peer review.</strong> Co-first, corresponding and presenting author at GIW 2026 and reviewer for ML4H 2026; mentored 30+ early-career people at Codeit.</li></ul></div></div>
   </section>
 
   <!-- EXPERIENCE -->
@@ -505,13 +505,13 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="when"><span class="co">OMIXAI</span><span>Feb 2025 – Present</span><br><span class="loc">Seoul · formerly RadiSen</span></div>
         <div class="what">
           <h3>AI Researcher</h3>
-          <div class="sub">Cross-modal learning · Multi-omics · Drug response</div>
-          <ul><li>Technical lead for multi-omics R&amp;D that combines proteomics, RNA and H&amp;E for drug-response prediction in an 8-person team (4 proteomics, 4 AI), including LoRA/PEFT fine-tuning of proteomic foundation models. In external validation on an independent human-sarcoma cohort, drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li><li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D); planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; designed the evaluation protocol and chose the comparison models following CPNN, and ran about half of the experiments); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Built an LLM-based proteomics auto-insight system with Enrichr and STRING analysis that cut one analysis from about a week of manual work to 1–2 hours (deployed in-house, ~9 months), a prototype that interprets model predictions and SHAP attributions, and a data-transfer system with a partner company.</li></ul>
+          <div class="sub">LLM systems · Cross-modal learning · Foundation-model fine-tuning</div>
+          <ul><li>Develop models that predict drug response from proteomics in human and canine tumors.</li><li>Planned and ran OMIXAI&#x27;s Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).</li><li>Co-first author of MoSPR (gene expression from H&amp;E, code released; co-implemented the model, designed the evaluation protocol, ran about half of the experiments and prepared the public code); co-author of the TNBC spatial-proteomics preprint and of G2L (pathology foundation-model distillation, AAAI 2026 workshop paper).</li><li>Designed and built an LLM-based proteomics analysis system that cut one analysis from about a week of manual work to 1–2 hours (basic reports within 30 minutes); ran it in-house for about nine months.</li></ul>
         <details class="project-detail"><summary>Details</summary><ul>
-            <li>Built a proteomics foundation-model corpus and fine-tuned models with LoRA/PEFT.</li>
+            <li>Fine-tuned proteomic foundation models with LoRA/PEFT.</li>
             <li>Reproduced a published molecular foundation model (MiniMol) end-to-end, including pretraining, and ran pretraining-data scaling experiments on scaffold-based subsets of an ~83M-molecule dataset (PM6), using GNNs and RDKit.</li>
-            <li>Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D), and externally validated drug-response models on an independent human-sarcoma cohort (Pan-Sarcoma program): drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms.</li>
-            <li>Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released); designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the baseline comparisons.</li>
+            <li>Develop drug-response prediction models for human and canine tumors; results are not public yet.</li>
+            <li>Co-first author of the MoSPR preprint on gene-expression prediction from H&amp;E (code released): co-implemented the model, designed the evaluation protocol, chose the 14 comparison models and ran half of the experiments; prepared the public code, baseline environments and scripts that reproduce the paper's tables.</li>
             <li>Co-authored the G2L paper (AAAI 2026 Workshop W3PHIAI; accepted paper, oral presentation by a co-author) and a 2026 spatial-proteomics preprint on triple-negative breast cancer.</li>
             
           </ul></details></div>
@@ -526,7 +526,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
             <li>First-authored a two-hospital breast-cancer recurrence study (Scientific Reports 2025). Built a WSI pipeline that processed 500+ slides.</li>
             <li>With the Deep Bio team, developed the glomerular segmentation model for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track). Co-authored the challenge report (Medical Image Analysis, 2026).</li>
             <li>Presented breast-cancer pathology AI work as first author at AACR (2022, 2023) and USCAP (2022). Co-authored posters on survival prediction in pancreatic and breast cancer.</li>
-            <li>Ran DDP/FSDP distributed training for pathology models.</li>
+            <li>Ran DDP/FSDP distributed training for pathology models, from a single 8-GPU server up to 80 GPUs (ten servers with eight RTX A5000s each on a 10G network).</li>
             
           </ul></details></div>
       </div>
@@ -556,10 +556,20 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 
       <article class="card">
         <div class="card-body">
-          <div class="k">OMIXAI · International collaboration · National Cancer Center Korea</div>
-          <h3><span class="term">Pan-Sarcoma</span>: Drug response in human and canine tumors</h3>
+          <div class="k">Drug response · OMIXAI</div>
+          <h3>Drug response prediction in human and canine tumors</h3>
           <div class="tagline"><span class="meta-unit">Participating researcher</span> <span class="meta-unit"><span class="term">2025–2028</span></span> <span class="meta-unit">Ongoing; results not yet public</span></div>
-          <p>The <span class="term">Pan-Sarcoma</span> proteogenomic profiling program runs as two parallel studies: human sarcoma with Kyung Hee Univ. Medical Center, and canine tumors with Konkuk Univ. College of Veterinary Medicine and an overseas cancer center. In external validation on an independent human-sarcoma cohort, drug-level ranking held up, and the initially weak cell-line-level ranking improved after adding drug-specific interaction terms. In the canine study, we combine proteomics, H&amp;E images and RNA provided by the partner institutions to predict drug response and study molecular characteristics. The dataset began with sarcoma and now covers multiple cancer types.</p>
+          <p>I develop models that predict drug response from proteomics in human and canine tumors. Details and results are not public yet.</p>
+        </div>
+      </article>
+
+      <article class="card with-figure">
+        <a class="card-fig" href="/assets/proj_kbeautygate_architecture.jpg" target="_blank" rel="noopener"><img src="/assets/proj_kbeautygate_architecture.jpg" alt="K-BeautyGate architecture: one Python workflow run on a Vercel web demo and inside an NVIDIA OpenShell sandbox on Brev" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">Side project · NVIDIA Agentic AI Hackathon 2026 · Main round</div>
+          <h3>K-BeautyGate: A sandboxed K-beauty shopping agent for visitors to Korea</h3>
+          <div class="tagline"><span class="meta-unit"><span><span class="term">Nemotron</span> + rule checks</span> <b>KO / EN / JA / ZH</b></span> <span class="meta-unit"><span>Out-of-policy access attempts denied</span> <b>4 / 4</b></span> <a href="https://k-beauty-gate-zeta.vercel.app/" target="_blank" rel="noopener">live ↗</a> <a href="https://github.com/Team-FlyGate/K-BeautyGate" target="_blank" rel="noopener">code ↗</a></div>
+          <p>Built by Team FlyGate (team of 5) for the main round of the same hackathon; FlyGate (above) was our entry in the final and took 1st place. The agent turns a visitor's preferences, ingredients to avoid, budget and time into product picks with reasons, a store route and a Korean card to show shop staff. I wrote the core Python workflow, the web demo and its Vercel deployment, the checks against Korean MFDS and Taiwan TFDA ingredient and recall data, and the guards that refuse risky requests and <span class="term">prompt-injected</span> documents. The same code runs inside an NVIDIA OpenShell sandbox on Brev, where the archived run shows normal model calls allowed and file and network access outside the policy denied.</p>
         </div>
       </article>
 
@@ -568,24 +578,15 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="k">Precision oncology · OMIXAI</div>
           <h3>Veterinary oncology CDSS &amp; Virtual Cell</h3>
           <div class="tagline"><span class="meta-unit">Canine drug recommendation</span> <span class="meta-unit">IPET national R&amp;D · 2026–2030</span> <span class="meta-unit">CRISPR perturbation</span></div>
-          <p>Developed a <span class="term">drug-recommendation</span> algorithm for canine cancer, intended for a clinical decision support system. Planned and ran OMIXAI's entry in the Arc Institute Virtual Cell Challenge (predicting <span class="term">CRISPR-knockdown</span> response in pluripotent stem cells).</p>
+          <p>Work on drug recommendation for canine cancer. Also planned and ran OMIXAI's entry in the Arc Institute Virtual Cell Challenge (predicting <span class="term">CRISPR-knockdown</span> response in pluripotent stem cells).</p>
         </div>
       </article>
-      <article class="card">
-        <div class="card-body">
-          <div class="k">Multi-omics · OMIXAI</div>
-          <h3><span class="term">RNA–protein</span> analysis for <span class="term">dual-target</span> siRNA selection</h3>
-          <div class="tagline"><span class="meta-unit"><span>Genes</span> <b>11,238</b></span> <span class="meta-unit"><span>Median Spearman</span> <b>ρ 0.441</b></span> <span class="meta-unit">CPTAC GBM, n = 100</span></div>
-          <p>Part of a glioblastoma <span class="term">dual-target</span> siRNA program. Matched transcriptome and proteome for 100 CPTAC GBM patients and tested how well RNA expression tracks protein abundance for each gene. Used <span class="term">1,000-permutation</span> nulls, <span class="term">multiple-testing</span> correction, sensitivity checks and flags for variability, low expression and missingness to build an evidence table for ranking <span class="term">wet-lab</span> candidates. I then packaged siRNA-efficacy prediction as a Python package and CLI, with MLflow experiment tracking, a web page and a tutorial for the team.</p>
-        </div>
-      </article>
-
       <article class="card">
         <div class="card-body">
           <div class="k">Representation learning · OMIXAI</div>
           <h3>Foundation models for proteomics and molecules</h3>
           <div class="tagline"><span class="meta-unit">LoRA / PEFT fine-tuning</span> <span class="meta-unit">MiniMol pretraining reproduced</span> <span class="meta-unit">PM6, ~83M molecules</span> <span class="meta-unit">GNN · RDKit</span></div>
-          <p>Built a corpus for pretraining proteomic foundation models and fine-tuned them with LoRA/PEFT, checking whether frozen embeddings actually beat raw features. Separately, reproduced a published molecular foundation model (MiniMol) end-to-end, including pretraining, and ran pretraining-data scaling experiments on scaffold-based subsets of an ~83M-molecule dataset (PM6), using GNNs and RDKit.</p>
+          <p>Fine-tuned proteomic foundation models with LoRA/PEFT. Separately, reproduced a published molecular foundation model (MiniMol) end-to-end, including pretraining, and ran pretraining-data scaling experiments on scaffold-based subsets of an ~83M-molecule dataset (PM6), using GNNs and RDKit.</p>
         </div>
       </article>
 
@@ -594,20 +595,20 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="card-body">
           <div class="k">Side project · NVIDIA Agentic AI Hackathon 2026 · 1st Place</div>
           <h3>FlyGate: Drug discovery and safety monitoring</h3>
-          <div class="tagline"><span class="meta-unit"><span><span class="term">Off-the-shelf</span> NIM checks · OpenFold3 RMSD</span> <b>1.0 Å</b></span> <span class="meta-unit"><span><span class="term">Boltz-2</span> affinity</span> <b>ρ 0.767</b></span> <a href="https://flygate.kr" target="_blank" rel="noopener">live ↗</a> <a href="https://github.com/Team-FlyGate/Project-FlyGate" target="_blank" rel="noopener">code ↗</a></div>
+          <div class="tagline"><span class="meta-unit"><span>Checks of the <span class="term">off-the-shelf</span> models · OpenFold3 RMSD</span> <b>1.0 Å</b></span> <span class="meta-unit"><span><span class="term">Boltz-2</span> affinity</span> <b>ρ 0.767</b></span> <a href="https://flygate.kr" target="_blank" rel="noopener">live ↗</a> <a href="https://github.com/Team-FlyGate/Project-FlyGate" target="_blank" rel="noopener">code ↗</a></div>
           <p>1st place (team of 5) at the NVIDIA Agentic AI Hackathon 2026, run with FAST CAMPUS, after reaching the top-5 final. It links <span class="term">pre-market</span> target binding (FlyDiscovery) and <span class="term">post-market</span> <span class="term">adverse-event</span> surveillance (FlyVigilance) in one agent. I built the FlyDiscovery module and its <span class="term">discovery-workbench</span> UI. The module runs structure prediction, docking and <span class="term">binding-affinity</span> scoring with BioNeMo NIM (OpenFold3, DiffDock, <span class="term">Boltz-2</span>).</p>
         </div>
       </article>
-
 
       <article class="card">
         <div class="card-body">
           <div class="k">LLM · Proteomics · OMIXAI</div>
           <h3><span class="term">LLM-based</span> proteomics auto-insight system</h3>
-          <div class="tagline"><span class="meta-unit">FastAPI · Next.js · LangChain</span> <span class="meta-unit">GPT-4o / Gemini</span> <span class="meta-unit">In-house deployment, ~9 months</span></div>
-          <p>An end-to-end pipeline that takes uploaded proteomics data through clustering, <span class="term">differential expression</span>, enrichment (Enrichr) and protein-network analysis (STRING), generates a PDF report, and uses an LLM to interpret the biology and answer follow-up questions. I wrote the PRD and built the backend, frontend and job queue; it ran on in-house servers for about nine months. I also prototyped a version that passed drug-response predictions and their SHAP attributions to the agent for interpretation.</p>
+          <div class="tagline"><span class="meta-unit">One analysis: ~1 week → 1–2 hours</span> <span class="meta-unit">In-house deployment, ~9 months</span></div>
+          <p>Upload proteomics data and the system runs the analysis, writes a report, and uses an LLM to explain the results and answer follow-up questions. I planned it, built the backend and frontend, deployed it in-house and ran it for about nine months.</p>
         </div>
       </article>
+
 
       <article class="card with-figure">
         <a class="card-fig" href="/assets/proj_brain_ct.jpg" target="_blank" rel="noopener"><img src="/assets/proj_brain_ct.jpg" alt="Brain CT hemorrhage segmentation and class-activation maps" loading="lazy"></a>
@@ -615,7 +616,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="k">Medical imaging · SeoulTech × SK / Ajou Univ. Hospital · 2019</div>
           <h3><span class="term">Brain-hemorrhage</span> detection on CT</h3>
           <div class="tagline"><span class="meta-unit"><span>Segmentation Dice</span> <b>0.66</b></span> <span class="meta-unit"><span>Slice accuracy</span> <b>0.90</b></span> <span class="meta-unit">held up on external RSNA data (674k slices)</span> <a href="https://github.com/Geongyu/SK-Project" target="_blank" rel="noopener">code ↗</a></div>
-          <p>Industry project at SeoulTech&#x27;s Data Intelligence Lab (Jun–Dec 2019, PI Prof. Sangheum Hwang), where I was one of two main researchers. Built hemorrhage segmentation (<span class="term">U-Net</span>, 279 training / 50 test patients) and a <span class="term">slice-level</span> classifier (EfficientNet, 523 / 143 patients). 2D beat 3D because the slices are 5&nbsp;mm thick. On the external RSNA intracranial-hemorrhage set the classifier&#x27;s ranking performance did not drop, and <span class="term">class-activation</span> maps confirmed it looked at the bleed. 80% of missed slices had 100 or fewer labelled pixels, pointing to label noise rather than model error.</p>
+          <p>Industry project at SeoulTech&#x27;s Data Intelligence Lab (Jun–Dec 2019, PI Prof. Sangheum Hwang), where I was one of two main researchers. Built hemorrhage segmentation (<span class="term">U-Net</span>, 279 training / 50 test patients) and a <span class="term">slice-level</span> classifier (EfficientNet, 523 / 143 patients). 2D beat 3D because the slices are 5&nbsp;mm thick. On the external RSNA intracranial-hemorrhage set the classifier&#x27;s ranking performance did not drop, and <span class="term">class-activation</span> maps confirmed it looked at the bleed. 80% of missed slices had very small labelled areas (100 pixels or fewer).</p>
         </div>
       </article>
 
@@ -631,19 +632,11 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <p>ADMET prediction and <span class="term">drug–target</span> interaction modeling for early <span class="term">drug-property</span> profiling, and an <span class="term">active-learning</span> framework that defines <span class="term">out-of-distribution</span> pathology samples to make labeling more efficient. Internal R&amp;D, no public results.</p>
         </div>
       </article><article class="card with-figure">
-        <a class="card-fig" href="/assets/proj_kbeautygate_architecture.jpg" target="_blank" rel="noopener"><img src="/assets/proj_kbeautygate_architecture.jpg" alt="K-BeautyGate architecture: one Python workflow run on a Vercel web demo and inside an NVIDIA OpenShell sandbox on Brev" loading="lazy"></a>
-        <div class="card-body">
-          <div class="k">Side project · NVIDIA Agentic AI Hackathon 2026 · Main round</div>
-          <h3>K-BeautyGate: A sandboxed K-beauty shopping agent for visitors to Korea</h3>
-          <div class="tagline"><span class="meta-unit"><span><span class="term">Nemotron</span> + rule checks</span> <b>KO / EN / JA / ZH</b></span> <span class="meta-unit"><span>OpenShell bypass attempts denied</span> <b>4 / 4</b></span> <a href="https://k-beauty-gate-zeta.vercel.app/" target="_blank" rel="noopener">live ↗</a> <a href="https://github.com/Team-FlyGate/K-BeautyGate" target="_blank" rel="noopener">code ↗</a></div>
-          <p>Built by Team FlyGate (team of 5) for the main round of the same hackathon; FlyGate (above) was our entry in the final and took 1st place. The agent turns a visitor's preferences, ingredients to avoid, budget and time into product picks with reasons, a store route and a Korean card to show shop staff. I wrote the core Python workflow, the web demo and its Vercel deployment, the checks against Korean MFDS and Taiwan TFDA ingredient and recall data, and the guards that refuse risky requests and <span class="term">prompt-injected</span> documents. The same code runs inside an NVIDIA OpenShell sandbox on Brev, where the archived run shows normal model calls allowed and file and network access outside the policy denied.</p>
-        </div>
-      </article><article class="card with-figure">
         <a class="card-fig" href="/assets/proj_screw.jpg" target="_blank" rel="noopener"><img src="/assets/proj_screw.jpg" alt="Machine-vision screw localization with circle detection" loading="lazy"></a>
         <div class="card-body">
           <div class="k">Computer vision · Fronttec</div>
           <h3>Screw defect classification</h3>
-          <div class="tagline"><span class="meta-unit">5 classes</span> <span class="meta-unit"><b>&lt;0.3s / image</b></span></div>
+          <div class="tagline"><span class="meta-unit">5 classes</span> <span class="meta-unit">Requirement: &lt;0.3s / image</span></div>
           <p>Defect detection on a manufacturing line (969 images, 5 classes) under a hard 0.3s/image limit. Used machine vision (not DL) to locate the screw and remove the background before classification, which improved accuracy.</p>
         </div>
       </article>
@@ -651,7 +644,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="card-body">
           <div class="k">Tabular ML · Zigbang</div>
           <h3>Apartment price prediction</h3>
-          <div class="tagline"><span class="meta-unit">1.6M records</span> <span class="meta-unit">Metric: RMSE</span></div>
+          <div class="tagline"><span class="meta-unit">1.6M records</span></div>
           <p><span class="term">Transaction-price</span> modeling for Seoul/Busan from 1.6M records. <span class="term">Re-matched</span> addresses by postal code to fix mislabeled districts and added <span class="term">public-API</span> features (nearby subway, schools) that the raw data lacked.</p>
         </div>
       </article>
@@ -685,10 +678,10 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <a class="paper-figure" href="https://doi.org/10.5281/zenodo.24166066" target="_blank" rel="noopener"><img src="/assets/pub_velocity_alpha.jpg" alt="Transcription rate α agrees across two multiome velocity methods (Spearman ρ = 0.88, 538 genes)" loading="lazy"></a>
 
         <div class="main">
-          <span class="venue"><span class="meta-unit">ML4H 2026 Findings</span> <span class="meta-unit">Accepted paper · Poster</span> <span class="meta-unit"><span class="term">Co-author</span> · presenter</span> <span class="meta-unit hl">Also accepted oral at BIOINFO/GIW ISCB-Asia 2026</span></span>
+          <span class="venue"><span class="meta-unit">ML4H 2026 Findings</span> <span class="meta-unit">Accepted paper · Poster</span> <span class="meta-unit"><span class="term">Co-author</span> · presenter</span> <span class="meta-unit hl">Oral at BIOINFO/GIW ISCB-Asia 2026</span></span>
           <h3>A reliability map for <span class="term">per-gene</span> multiome RNA velocity parameters in <span class="term">single-cell</span> kinetics</h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p>We asked whether the <span class="term">per-gene</span> parameters from multiome RNA velocity methods (transcription rate α, degradation rate γ, chromatin-to-transcription lag) are reliable. Five velocity methods were tested on four axes (<span class="term">cross-method</span> reproducibility, an <span class="term">ATAC-shuffle</span> control, replication in five external multiomes, and comparison with measured synthesis and degradation rates). Only α reproduced across methods, and the γ and lag estimates need orthogonal validation.</p><div class="metrics"><span class="meta-unit"><span>α reproducibility</span> <b>ρ = 0.88</b></span> <span class="meta-unit"><span>γ</span> <b>ρ ≈ −0.1</b></span> <span class="meta-unit"><span class="term">pre-registered</span> 6 / 6 passed</span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p>We asked whether the <span class="term">per-gene</span> parameters from multiome RNA velocity methods (transcription rate α, degradation rate γ, chromatin-to-transcription lag) are reliable. Five velocity methods were tested on four axes (<span class="term">cross-method</span> reproducibility, an <span class="term">ATAC-shuffle</span> control, replication in five external multiomes, and comparison with measured synthesis and degradation rates). Only α reproduced across methods, and the γ and lag estimates need orthogonal validation.</p><div class="metrics"><span class="meta-unit"><span>α reproducibility</span> <b>ρ = 0.88</b></span> <span class="meta-unit"><span>γ</span> <b>ρ ≈ −0.1</b></span> <span class="meta-unit">all 6 <span class="term">pre-registered</span> criteria passed</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://doi.org/10.5281/zenodo.24166066" target="_blank" rel="noopener">Archive (Zenodo) ↗</a>
           <a class="go" href="https://github.com/biospin/velocity-reliability-map" target="_blank" rel="noopener">Code ↗</a>
@@ -777,7 +770,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">Preprint</span> <span class="meta-unit">2026</span> <span class="meta-unit">Under review</span> <span class="meta-unit"><span class="term">Co-first</span> author †</span></span>
           <h3><a href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">MoSPR: <span class="term">Histology-to-Gene</span> Expression Prediction with <span class="term">Morpho-Spatial</span> Macrostates and <span class="term">Low-Rank</span> Molecular Programs</a></h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: I designed the evaluation protocol and chose the comparison models, following CPNN, and ran about half of the experiments, including the comparisons against the 14 baselines, shared with the other co-first author; I also wrote part of the appendix and copy-edited.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p>A linear model that groups WSI patches into morphological microstates, finds spatial macrostates from their adjacency, and maps them to gene expression through <span class="term">low-rank</span> molecular programs. It outperformed 14 baselines on three TCGA cancer types and stayed ahead of them when trained on less data. Because the model is linear, each prediction can be decomposed into global and <span class="term">region-specific</span> programs. My part: I co-implemented the model, designed the evaluation protocol, chose the 14 comparison models and ran about half of the experiments. I also prepared the public code, the baseline environments and the scripts that reproduce the paper's tables.</p><div class="metrics"><span class="meta-unit"><span><span class="term">Gene-wise</span> PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">1st of 15 methods in the paper's benchmark</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">arXiv ↗</a>
           <a class="go" href="https://github.com/Radisen-Panthera/MoSPR" target="_blank" rel="noopener">Code ↗</a>
@@ -792,7 +785,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">Preprint</span> <span class="meta-unit">2026</span> <span class="meta-unit"><span class="term">Co-author</span></span></span>
           <h3><a href="https://arxiv.org/abs/2608.03145" target="_blank" rel="noopener"><span class="term">AI-guided</span> deep visual proteomics reveals recurrence-associated <span class="term">morpho-molecular</span> signatures within <span class="term">triple-negative</span> breast cancers</a></h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p><span class="term">H&amp;E-based</span> AI risk scores were used to select regions for spatial proteomics in 156 <span class="term">triple-negative</span> breast cancer patients. <span class="term">High-risk</span> niches showed proliferative programs and <span class="term">low-risk</span> niches showed immune activation. Combining the resulting <span class="term">13-protein</span> signature with the <span class="term">image-based</span> risk score improved prognostic performance.</p><div class="metrics"><span class="meta-unit"><span>H&amp;E risk model</span> <b>AUC 0.77 / <span class="term">C-index</span> 0.77</b></span> <span class="meta-unit">independent test</span> <span class="meta-unit"><span>H&amp;E + <span class="term">13-protein</span> composite</span> <b>OOB <span class="term">C-index</span> 0.679 → 0.739</b></span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p><span class="term">H&amp;E-based</span> AI risk scores were used to select regions for spatial proteomics in 156 <span class="term">triple-negative</span> breast cancer patients. <span class="term">High-risk</span> niches showed proliferative programs and <span class="term">low-risk</span> niches showed immune activation. Combining the resulting <span class="term">13-protein</span> signature with the <span class="term">image-based</span> risk score improved prognostic performance.</p><div class="metrics"><span class="meta-unit"><span>H&amp;E risk model</span> <b>AUC 0.77 / <span class="term">C-index</span> 0.77</b></span> <span class="meta-unit">independent test</span> <span class="meta-unit"><span>H&amp;E + <span class="term">13-protein</span> composite</span> <b>out-of-bag <span class="term">C-index</span> 0.679 → 0.739</b></span></div></details></div>
         <a class="go" href="https://arxiv.org/abs/2608.03145" target="_blank" rel="noopener">arXiv ↗</a>
       </article>
 
@@ -819,10 +812,10 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <article class="row" id="molecular-substitution">
 
         <div class="main">
-          <span class="venue"><span class="meta-unit">BIOINFO/GIW <span class="term">ISCB-Asia</span> 2026</span> <span class="meta-unit">Accepted poster</span> <span class="meta-unit"><span class="term">Co-first</span>, corresponding &amp; presenting author</span></span>
+          <span class="venue"><span class="meta-unit">BIOINFO/GIW <span class="term">ISCB-Asia</span> 2026</span> <span class="meta-unit">Poster</span> <span class="meta-unit"><span class="term">Co-first</span>, corresponding &amp; presenting author</span></span>
           <h3>Predictability is not substitutability: a <span class="term">cost-of-substitution</span> framework for <span class="term">H&amp;E-based</span> molecular prediction across 5 cancers</h3>
 
-        <details class="research-detail"><summary>Research summary</summary><p>Seoul · Nov <span class="term">17–20</span>, 2026. High accuracy does not make an H&amp;E model a substitute for a molecular test. We defined substitution cost as the deviation from a prespecified treatment routing caused by each misclassification, and applied one <span class="term">pre-registered</span> protocol (UNI + <span class="term">CLAM-SB</span>, <span class="term">site-disjoint</span> <span class="term">hold-outs</span>, <span class="term">label-shuffle</span> controls) to five cancers (breast, lung, colorectal, gastric, head and neck). Predictions for lung, gastric and head-and-neck cancer were sealed by commit before any hold-out result existed. Of the 10 sealed endpoints, 3 were positive controls and 7 were candidates: 1 confirmed (HPV status in head and neck, AUROC 0.959) and 6 undecided, each with fewer than the 25 hold-out positives the protocol required. Lung histological subtype, a control, scored highest (AUROC 0.939) but was excluded after a <span class="term">site-confounding</span> audit. Breast and colorectal endpoints were reported but not counted. With Pseudo Lab. My part: designed the evaluation protocol, re-ran and finalized the analysis (including the endometrial extension), and wrote the abstract and manuscript drafts.</p><div class="metrics"><span class="meta-unit"><span>Confirmed</span> <b>HNSC HPV · AUROC 0.959</b></span> <span class="meta-unit"><span>Excluded</span> <b>lung subtype · V(site, label) = 1.0</b></span></div></details></div>
+        <details class="research-detail"><summary>Research summary</summary><p>Seoul · Nov <span class="term">17–20</span>, 2026. High accuracy does not make an H&amp;E model a substitute for a molecular test. We defined substitution cost as the deviation from a prespecified treatment routing caused by each misclassification, and applied one <span class="term">pre-registered</span> protocol (UNI + <span class="term">CLAM-SB</span>, <span class="term">site-disjoint</span> <span class="term">hold-outs</span>, <span class="term">label-shuffle</span> controls) to five cancers (breast, lung, colorectal, gastric, head and neck). Predictions for lung, gastric and head-and-neck cancer were sealed by commit before any hold-out result existed. Of the 10 sealed endpoints, 3 were positive controls and 7 were candidates: 1 confirmed (HPV status in head and neck, AUROC 0.959) and 6 undecided, each with fewer than the 25 hold-out positives the protocol required. Lung histological subtype, a control, scored high (AUROC 0.939) but was excluded after a <span class="term">site-confounding</span> audit. Breast and colorectal endpoints were reported but not counted. With Pseudo Lab. My part: designed the evaluation protocol, re-ran and finalized the analysis (including the endometrial extension), and wrote the abstract and manuscript drafts.</p><div class="metrics"><span class="meta-unit"><span>Confirmed</span> <b>HNSC HPV · AUROC 0.959</b></span> <span class="meta-unit"><span>Excluded</span> <b>lung subtype · V(site, label) = 1.0</b></span></div></details></div>
         <div class="gos">
           <a class="go" href="https://doi.org/10.5281/zenodo.24068874" target="_blank" rel="noopener">Abstract (Zenodo) ↗</a><a class="go" href="/archive/conferences/GIW2026_poster_substitutability.pdf" target="_blank" rel="noopener">Poster ↗</a>
           <a class="go" href="https://github.com/Geongyu/predictability-substitutability" target="_blank" rel="noopener">Code ↗</a>
@@ -953,7 +946,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="sub">Research member (Runner) · Completed</div>
           <ul>
             <li>Member of a nine-person team working on AI agents for biological research.</li>
-            <li>Two studies from the project were accepted at BIOINFO/GIW ISCB-Asia 2026, one as a poster (co-first, corresponding and presenting author) and one as an oral presentation (co-author). The co-authored study was then accepted to the ML4H 2026 Findings track, where I present the poster.</li>
+            <li>Two studies from the project were accepted at BIOINFO/GIW ISCB-Asia 2026, one as a poster (co-first, corresponding and presenting author) and one as an oral presentation (co-author). The co-authored study was then accepted to the ML4H 2026 Findings track, where I presented the poster.</li>
           </ul>
         </div>
       </div>
@@ -996,7 +989,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
   <section class="block" id="skills">
     <div class="head"><h2>Tools</h2></div>
 
-  <div class="two"><div class="skillset"><h3>Pathology Stack</h3><div class="tags"><span class="tag">OpenSlide</span><span class="tag">QuPath</span><span class="tag">CLAM / weakly-supervised MIL</span><span class="tag">UNI · CONCH · Virchow</span><span class="tag">WSI tiling</span></div></div><div class="skillset"><h3>Bio / Omics</h3><div class="tags"><span class="tag">scanpy · AnnData</span><span class="tag">Single-cell perturbation</span><span class="tag">Proteomic representation</span><span class="tag">Molecular representation (GNN · RDKit)</span><span class="tag">ADMET</span></div></div><div class="skillset"><h3>Deep Learning</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">HuggingFace</span><span class="tag">PEFT / LoRA</span><span class="tag">Accelerate</span><span class="tag">DDP / FSDP</span></div></div><div class="skillset"><h3>MLOps &amp; Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">R · SQL · Bash</span><span class="tag">Docker · Slurm</span><span class="tag">W&amp;B · MLflow</span><span class="tag">FastAPI · Git</span></div></div></div></section><section class="block" id="funding"><div class="head"><h2>Funded research</h2><span class="note">Participating researcher</span></div><details class="fold" open><summary>Show funded projects</summary><div class="fund"><h3><span class="term">Pan-Sarcoma</span> Proteogenomic Profiling for Precision Oncology</h3><div class="meta">National Cancer Center Korea · Korea–US Cancer Joint Research Program · RS-2025-02243055<br>International collaboration · human sarcoma (Kyung Hee Univ. Medical Center) · canine tumors (Konkuk Univ. College of Veterinary Medicine · overseas cancer center)<br>Apr 2025 – Dec 2028 · ongoing · Participating Researcher</div></div><div class="fund"><h3><span class="term">Virtual-Cell</span> CDSS for Veterinary Oncology</h3><div class="meta">IPET (Korea Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry) · Precision diagnostics for major intractable diseases · RS-2026-25527499<br>2026 – 2030 · ongoing · Participating Researcher</div></div><div class="fund"><h3><span class="term">General-Purpose</span> AI for Cancer Pathology Diagnosis</h3><div class="meta">Lead: Deep Bio · National R&amp;D Program<br>Program Apr 2021 – Dec 2025 · Participating Researcher, Apr 2021 – Jan 2025</div></div><div class="fund"><h3><span class="term">Brain-hemorrhage</span> detection AI on CT (industry–academia project)</h3><div class="meta">SeoulTech Data Intelligence Lab × SK · Ajou Univ. Hospital data<br>PI: Prof. Sangheum Hwang · Jun 2019 – Dec 2019 · completed · Key participating researcher</div></div><div class="fund"><h3>AI–Semiconductor Convergence Specialist Training Program</h3><div class="meta">National Research Foundation of Korea · System Semiconductor Convergence Specialist Training · RS-2020-NR047145<br>During M.S. at SeoulTech · completed · Participating researcher</div></div></details></section>
+  <div class="two"><div class="skillset"><h3>Pathology Stack</h3><div class="tags"><span class="tag">OpenSlide</span><span class="tag">QuPath</span><span class="tag">CLAM / weakly-supervised MIL</span><span class="tag">UNI · CONCH · Virchow</span><span class="tag">WSI tiling</span></div></div><div class="skillset"><h3>Bio / Omics</h3><div class="tags"><span class="tag">scanpy · AnnData</span><span class="tag">Single-cell perturbation</span><span class="tag">Proteomic representation</span><span class="tag">Molecular representation (GNN · RDKit)</span><span class="tag">ADMET</span></div></div><div class="skillset"><h3>Deep Learning</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">HuggingFace</span><span class="tag">PEFT / LoRA</span><span class="tag">Accelerate</span><span class="tag">DDP / FSDP</span></div></div><div class="skillset"><h3>MLOps &amp; Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">R · SQL · Bash</span><span class="tag">Docker · Slurm</span><span class="tag">W&amp;B · MLflow</span><span class="tag">FastAPI · Git</span></div></div></div></section><section class="block" id="funding"><div class="head"><h2>Funded research</h2><span class="note">Participating researcher</span></div><details class="fold" open><summary>Show funded projects</summary><div class="fund"><h3><span class="term">Pan-Sarcoma</span> Proteogenomic Profiling for Precision Oncology</h3><div class="meta">National Cancer Center Korea · Korea–US Cancer Joint Research Program · RS-2025-02243055<br>International collaboration<br>Apr 2025 – Dec 2028 · ongoing · Participating Researcher</div></div><div class="fund"><h3><span class="term">Virtual-Cell</span> CDSS for Veterinary Oncology</h3><div class="meta">IPET (Korea Institute of Planning and Evaluation for Technology in Food, Agriculture and Forestry) · Precision diagnostics for major intractable diseases · RS-2026-25527499<br>2026 – 2030 · ongoing · Participating Researcher</div></div><div class="fund"><h3><span class="term">General-Purpose</span> AI for Cancer Pathology Diagnosis</h3><div class="meta">Lead: Deep Bio · National R&amp;D Program<br>Program Apr 2021 – Dec 2025 · Participating Researcher, Apr 2021 – Jan 2025</div></div><div class="fund"><h3><span class="term">Brain-hemorrhage</span> detection AI on CT (industry–academia project)</h3><div class="meta">SeoulTech Data Intelligence Lab × SK · Ajou Univ. Hospital data<br>PI: Prof. Sangheum Hwang · Jun 2019 – Dec 2019 · completed · Key participating researcher</div></div><div class="fund"><h3>AI–Semiconductor Convergence Specialist Training Program</h3><div class="meta">National Research Foundation of Korea · System Semiconductor Convergence Specialist Training · RS-2020-NR047145<br>During M.S. at SeoulTech · completed · Participating researcher</div></div></details></section>
 
   <!-- CONTACT -->
   <section class="block contact" id="contact">
@@ -1013,7 +1006,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span>Geongyu Lee · Seoul, Korea</span>
-  <span class="upd">LAST UPDATED 2026-12-15</span>
+  <span class="upd">LAST UPDATED 2026-12-17</span>
 </footer>
 
 <!-- Cookie-free visit counts (GoatCounter). Clicks on CV downloads, email and game links are counted as events. -->

@@ -30,8 +30,8 @@ PUBS = [
     ("A reliability map for per-gene multiome RNA velocity parameters in single-cell kinetics.",
      "ML4H 2026, Findings track.",
      {"en": "Accepted paper · poster presentation · co-author, presenter · also oral at BIOINFO/GIW ISCB-Asia 2026",
-      "ko": "논문 채택 · 포스터 발표 · 공저자·발표자 · BIOINFO/GIW ISCB-Asia 2026 구두 발표 채택",
-      "ja": "論文採択 · ポスター発表 · 共著者・発表者 · BIOINFO/GIW ISCB-Asia 2026 口頭発表(採択)"}),
+      "ko": "논문 채택 · 포스터 발표 · 공저자·발표자 · BIOINFO/GIW ISCB-Asia 2026 구두 발표",
+      "ja": "論文採択 · ポスター発表 · 共著者・発表者 · BIOINFO/GIW ISCB-Asia 2026 口頭発表"}),
     ("KPIs 2024 challenge: Advancing glomerular segmentation from patch- to slide-level.",
      "Medical Image Analysis 114, 104234, 2026.",
      {"en": "Challenge report · co-author · team 2nd place, whole-slide track · doi.org/10.1016/j.media.2026.104234",
@@ -97,17 +97,16 @@ EN = {
     "h_talks": "Conference Presentations",
     "jobs": [
         ("OMIXAI (formerly RadiSen)", "Feb 2025 – Present", "AI Researcher · Seoul", [
-            "Technical lead for multi-omics R&amp;D combining proteomics, RNA and H&amp;E to predict drug response in an 8-person team (4 proteomics, 4 AI); fine-tuned proteomic foundation models with LoRA/PEFT and reproduced a molecular foundation model (MiniMol) with pretraining-data scaling experiments.",
-            "Developed the drug-recommendation algorithm for a veterinary-oncology CDSS (IPET national R&amp;D) and externally validated drug-response models on an independent human-sarcoma cohort (drug ranking held moderately; weak cell-line ranking improved).",
-            "Built an LLM-based proteomics auto-insight system (FastAPI, Next.js, LangChain; Enrichr/STRING, PDF reports, Q&amp;A), deployed in-house for ~9 months, plus a prototype that interprets model predictions and SHAP values.",
+            "Develop models that predict drug response from proteomics in human and canine tumors; fine-tuned proteomic foundation models with LoRA/PEFT and reproduced a molecular foundation model (MiniMol) with pretraining-data scaling experiments.",
+            "Designed and built an LLM-based proteomics analysis system that cut one analysis from about a week of manual work to 1–2 hours (basic reports within 30 minutes); ran it in-house for about nine months.",
             "Planned and ran OMIXAI's Arc Institute Virtual Cell Challenge entry (CRISPR-knockdown response in pluripotent stem cells).",
-            "Co-first author of MoSPR (gene expression from H&amp;E, code released): designed the evaluation protocol and chose the comparison models following CPNN; ran half of the experiments. Ranked 1st of 15 in the paper's benchmark (three TCGA cancers).",
+            "Co-first author of MoSPR (gene expression from H&amp;E, code released): co-implemented the model, designed the evaluation protocol, chose the 14 comparison models and ran half of the experiments; prepared the public code, baseline environments and scripts that reproduce the paper's tables. Ranked 1st of 15 in the paper's benchmark (three TCGA cancers).",
         ]),
         ("Deep Bio", "Mar 2021 – Jan 2025", "AI Researcher · Seoul", [
             "First-authored a two-hospital study (n=125) predicting Oncotype DX recurrence-score risk groups from H&amp;E slides alone (Scientific Reports 2025; sensitivity 0.86 / 0.75 / 0.53 for low / intermediate / high risk). Built a WSI pipeline that processed 500+ slides.",
             "Developed a lymph-node metastasis detection model and, with the Deep Bio team, the glomerular segmentation model for the KPIs 2024 Challenge at MICCAI 2024 (2nd place, whole-slide track). Co-authored the challenge report (Medical Image Analysis, 2026).",
             "Developed prostate metastasis and recurrence-risk models, incl. lymph-node metastasis detection (unpublished).",
-            "Contributed to pre-deployment model validation and regulatory documentation for a medical-AI product submitted to Korea's MFDS; built Docker server automation and ran DDP/FSDP training.",
+            "Contributed to pre-deployment model validation and regulatory documentation for a medical-AI product submitted to Korea's MFDS; built Docker server automation and ran DDP/FSDP training on 8 to 80 GPUs.",
         ]),
         ("Nuricon", "2021", "Intern · Pangyo", [
             "Built a parking-lot fire-detection AI system.",
@@ -115,7 +114,7 @@ EN = {
     ],
     "projects": [
         ("Veterinary oncology CDSS: drug recommendation for canine cancer", "OMIXAI · IPET national R&amp;D · 2026–2030",
-         "Drug-recommendation algorithm for canine cancer toward a clinical decision-support system (internal R&amp;D, unpublished)."),
+         "Drug recommendation for canine cancer (internal R&amp;D, unpublished)."),
         ("Brain-hemorrhage detection on CT", "SeoulTech × SK / Ajou Univ. Hospital · 2019",
          "Hemorrhage segmentation (U-Net, Dice&nbsp;0.66, 50 test patients) and slice classification (accuracy&nbsp;0.90, 143 patients). Ranking performance held on the external RSNA set; class-activation maps confirmed the model looked at the bleed."),
     ],
@@ -136,7 +135,7 @@ EN = {
         ("KPIs 2024 Challenge · Whole-Slide Track",
          "2nd place · glomerular segmentation, held in conjunction with MICCAI 2024 · results published in Medical Image Analysis 2026"),
         ("Pan-Sarcoma Proteogenomic Profiling for Precision Oncology",
-         "National Cancer Center Korea · international · human (Kyung Hee Univ. Med. Ctr.) + canine (Konkuk Univ. Vet. Med., overseas cancer center) · 2025–2028 · Participating Researcher"),
+         "National Cancer Center Korea · international · 2025–2028 · Participating Researcher"),
         ("Virtual-Cell CDSS for Veterinary Oncology",
          "IPET / Ministry of Agriculture · 2026–2030 (ongoing) · Participating Researcher"),
         ("General-Purpose AI for Cancer Pathology Diagnosis",
@@ -150,7 +149,7 @@ EN = {
         ('Co-author, two Korean e-books on AI drug discovery (BOOKK)', '2026 · wrote the AI and math parts'),
     ],
     "talks": [
-        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · Accepted poster · Co-first &amp; corresponding author · doi.org/10.5281/zenodo.24068874'),
+        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · Poster · Co-first &amp; corresponding author · doi.org/10.5281/zenodo.24068874'),
         ('Predicting Protein Receptor Status from H&amp;E-stained Images in Breast Cancer', 'AACR Annual Meeting 2023 · Poster · First author'),
         ('Recurrence Risk Prediction Based on Automatic Histologic Analysis of Breast Cancer Using Whole Slide Images', 'AACR Annual Meeting 2022 · Poster · First author'),
         ('A Deep Learning based Pancreatic Adenocarcinoma Survival Prediction Model Applicable to Adenocarcinoma of Other Organs', 'AACR Annual Meeting 2022 · Poster · Co-author'),
@@ -182,11 +181,10 @@ KO = {
     "h_talks": "학회 발표",
     "jobs": [
         ("OMIXAI(구 래디센)", "2025.02 – 현재", "AI 리서처 · 서울", [
-            "프로테오믹스·RNA와 H&amp;E 병리를 통합한 약물 반응 예측 멀티오믹스 모델 R&amp;D 기술 리드(진행 중, 8인 팀: 단백체 분석 4명·AI 4명), 단백체 파운데이션 모델 LoRA/PEFT 미세조정, 분자 파운데이션 모델(MiniMol) 사전학습 재현 및 데이터 규모 실험",
-            "수의 종양 CDSS(IPET 국가 R&amp;D)용 반려견 종양 약물 추천 알고리즘 개발, Pan-Sarcoma 과제에서 독립 사람 육종 코호트로 약물 반응 모델 외부검증(약물 간 순위 예측 일정 수준 유지, 낮았던 세포주 간 순위는 약물별 상호작용 항으로 개선)",
-            "LLM 기반 단백체 자동 해석 시스템 설계·구현(FastAPI·Next.js·LangChain, GPT-4o/Gemini, Enrichr·STRING 연동, PDF 리포트, 결과 질의응답), 사내 서버 배포 후 약 9개월 운영, 모델 예측·SHAP 기여도 해석 프로토타입 구현",
+            "단백체 기반 약물 반응성 예측 모델 개발(사람·반려견 종양), 단백체 파운데이션 모델 LoRA/PEFT 미세조정, 분자 파운데이션 모델(MiniMol) 사전학습 재현 및 데이터 규모 실험",
+            "LLM 기반 단백체 분석 시스템을 설계·구현해 분석 1건을 수작업 약 1주에서 1~2시간(기본 리포트 30분 이내)으로 단축, 사내에서 약 9개월 운영",
             "Arc Institute Virtual Cell Challenge에 OMIXAI 팀으로 참가해 기획과 실험을 직접 수행(만능줄기세포 CRISPR 녹다운 반응 예측)",
-            "H&amp;E 기반 유전자 발현 예측 모델 MoSPR 공동 제1저자, CPNN을 참고해 검증 방법과 비교 모델을 직접 설계·선정하고 베이스라인 비교 등 실험 절반 담당(논문 벤치마크 15개 비교 모델 중 유전자별 PCC 1위, TCGA 3개 암종, 프리프린트·코드 공개)",
+            "H&amp;E 기반 유전자 발현 예측 모델 MoSPR 공동 제1저자: 모델을 공동 구현하고, 검증 방법을 설계하고 비교 모델 14종을 선정해 실험의 절반 수행. 비교 모델 실행 환경과 논문 결과 재현 코드를 정리해 공개(논문 벤치마크 15개 방법 중 유전자별 PCC 1위, TCGA 3개 암종, 프리프린트·코드 공개)",
             "G2L 논문(AAAI 2026 워크숍 W3PHIAI 구두 발표) 및 삼중음성 유방암 공간 프로테오믹스 프리프린트(2026) 공저자",
         ]),
         ("딥바이오", "2021.03 – 2025.01", "AI 리서처 · 서울", [
@@ -194,7 +192,7 @@ KO = {
             "림프절 전이 검출 모델 개발, 팀원들과 KPIs 2024 챌린지 사구체 분할 모델 개발(전체 슬라이드 트랙 2위, MICCAI 2024), 챌린지 결과 논문(Medical Image Analysis, 2026) 공저자",
             "전립선암 전이·재발 위험 모델 개발 담당(림프절 전이 모델 포함, 사내·미발표)",
             "AACR(2022, 2023)·USCAP(2022)에서 유방암 병리 AI 연구 제1저자 발표, 췌장암·유방암 생존 예측 포스터 공저자",
-            "식약처(MFDS) 인허가를 신청한 의료 AI 제품의 출시 전 모델 검증과 인허가 문서 작성에 참여, Docker 기반 사내 서버 자동화 도구 개발, DDP/FSDP 분산 학습 운용",
+            "식약처(MFDS) 인허가를 신청한 의료 AI 제품의 출시 전 모델 검증과 인허가 문서 작성에 참여, Docker 기반 사내 서버 자동화 도구 개발, DDP/FSDP 분산 학습 운용(GPU 8장부터 최대 80장)",
         ]),
         ("누리콘", "2021", "인턴 · 판교", [
             "주차장 화재 감지 AI 시스템 개발",
@@ -202,7 +200,7 @@ KO = {
     ],
     "projects": [
         ("수의 종양 CDSS: 반려견 종양 약물 추천", "OMIXAI · 농림식품기술기획평가원(IPET) 국가 R&amp;D · 2026 – 2030",
-         "임상 의사결정 지원 시스템(CDSS)용 반려견 종양 약물 추천 알고리즘 개발(사내 R&amp;D·미공개)"),
+         "반려견 종양 약물 추천 연구(사내 R&amp;D·미공개)"),
         ("CT 뇌출혈 검출", "서울과기대 × SK / 아주대병원 · 2019",
          "뇌출혈 분할(U-Net, Dice&nbsp;0.66, 테스트 50명)과 슬라이스 분류(정확도&nbsp;0.90, 테스트 143명), 외부 RSNA 데이터에서도 순위 성능 유지, class-activation map으로 모델이 출혈 부위를 보고 판단하는지 점검"),
     ],
@@ -223,7 +221,7 @@ KO = {
         ("KPIs 2024 챌린지 · 전체 슬라이드 트랙",
          "2위 · 사구체 분할 · MICCAI 2024 연계 개최 · 결과 논문 Medical Image Analysis 2026 게재"),
         ("정밀종양학을 위한 Pan-Sarcoma 프로테오지노믹스 프로파일링",
-         "국립암센터 한미암공동연구사업 · 국제 공동연구 · 사람 육종(경희대학교 의료원) + 반려견 종양(건국대 수의대 · 해외 암센터) · 2025 – 2028 · 참여연구원"),
+         "국립암센터 한미암공동연구사업 · 국제 공동연구 · 2025 – 2028 · 참여연구원"),
         ("수의 종양학을 위한 버추얼 셀 CDSS",
          "농림식품기술기획평가원(IPET) · 2026 – 2030(수행 중) · 참여연구원"),
         ("암 병리 진단용 범용 AI 개발·상용화",
@@ -238,7 +236,7 @@ KO = {
         ('AI 신약개발 전자책 2권 공저(부크크)', '2026 · 《질병의 신호를 읽어라》《약이 될 분자를 찾아라》 · AI·수학 파트 집필 · OMIXAI 동료들과 업무 외 시간에 자발적으로 진행'),
     ],
     "talks": [
-        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · 포스터 발표 채택 · 공동 제1저자·교신저자 · doi.org/10.5281/zenodo.24068874'),
+        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · 포스터 발표 · 공동 제1저자·교신저자 · doi.org/10.5281/zenodo.24068874'),
         ('Predicting Protein Receptor Status from H&amp;E-stained Images in Breast Cancer', 'AACR 연례학술대회 2023 · 포스터 발표 · 제1저자'),
         ('Recurrence Risk Prediction Based on Automatic Histologic Analysis of Breast Cancer Using Whole Slide Images', 'AACR 연례학술대회 2022 · 포스터 발표 · 제1저자'),
         ('A Deep Learning based Pancreatic Adenocarcinoma Survival Prediction Model Applicable to Adenocarcinoma of Other Organs', 'AACR 연례학술대회 2022 · 포스터 발표 · 공저자'),
@@ -270,11 +268,10 @@ JA = {
     "h_talks": "学会発表",
     "jobs": [
         ("OMIXAI (旧RadiSen)", "2025.02 – 現在", "AIリサーチャー · ソウル", [
-            "プロテオミクス・RNA・H&amp;Eを統合した薬剤応答予測のマルチオミクス研究開発の技術リードを担当(プロテオーム解析4名・AI 4名の8人チーム)、プロテオーム基盤モデルのLoRA/PEFT微調整、分子基盤モデル(MiniMol)の事前学習再現とデータ量実験",
-            "獣医腫瘍CDSS(IPET国家R&amp;D)向けに犬の腫瘍の薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題では独立したヒト肉腫コホートで薬剤応答モデルを外部検証(薬剤間の順位予測は一定水準を維持、低かった細胞株間の順位は薬剤別交互作用項で改善)",
-            "LLMベースのプロテオミクス自動解釈システムを設計・実装(FastAPI・Next.js・LangChain、Enrichr・STRING、PDFレポート、質疑応答)、社内で約9か月運用、モデル予測とSHAPの解釈プロトタイプも実装",
+            "プロテオミクスに基づく薬剤応答予測モデルを開発(ヒト・犬の腫瘍)、プロテオーム基盤モデルのLoRA/PEFT微調整、分子基盤モデル(MiniMol)の事前学習再現とデータ量実験",
+            "LLMベースのプロテオミクス解析システムを設計・実装し、解析1件を手作業の約1週間から1〜2時間(基本レポートは30分以内)に短縮。社内で約9か月運用",
             "Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当(多能性幹細胞のCRISPRノックダウン応答予測)",
-            "H&amp;E画像から遺伝子発現を予測するMoSPR論文の共同筆頭著者。CPNNを参考に検証方法と比較モデルを自ら設計・選定し、ベースライン比較を含む実験の約半分を担当(TCGA 3がん種での論文内比較で遺伝子別PCCが15手法中1位)",
+            "H&amp;E画像から遺伝子発現を予測するMoSPR論文の共同筆頭著者。モデルを共同で実装し、検証方法の設計と比較モデル14種の選定を行い、実験の約半分を担当。比較モデルの実行環境と論文結果の再現コードを整備して公開(TCGA 3がん種での論文内比較で遺伝子別PCCが15手法中1位)",
             "G2L論文(AAAI 2026 ワークショップ W3PHIAI 口頭発表)およびトリプルネガティブ乳がんの空間プロテオミクス研究(プレプリント、2026)の共著者",
         ]),
         ("Deep Bio", "2021.03 – 2025.01", "AIリサーチャー · ソウル", [
@@ -282,7 +279,7 @@ JA = {
             "リンパ節転移検出モデルの開発、Deep BioチームでのKPIs 2024チャレンジ向け糸球体セグメンテーションモデルの開発(WSIレベル部門2位、MICCAI&nbsp;2024)。チャレンジ報告論文(Medical Image Analysis、2026)の共著者",
             "前立腺がんの転移・再発リスクモデルの開発を担当(リンパ節転移モデルを含む、社内・未発表)",
             "AACR(2022、2023)・USCAP(2022)で乳がん病理AI研究を筆頭著者として発表。膵臓がん・乳がん生存予測ポスターの共著者",
-            "MFDSに承認申請された医療AI製品の実運用前検証と申請文書作成に貢献、Dockerによるサーバー自動化とDDP/FSDP分散学習",
+            "MFDSに承認申請された医療AI製品の実運用前検証と申請文書作成に貢献、Dockerによるサーバー自動化とDDP/FSDP分散学習(GPU 8基から最大80基)",
         ]),
         ("Nuricon", "2021", "インターン · 板橋(パンギョ)", [
             "駐車場向け火災検知AIシステムの開発",
@@ -290,7 +287,7 @@ JA = {
     ],
     "projects": [
         ("獣医腫瘍CDSS：犬の腫瘍に対する薬剤推薦", "OMIXAI · 農林食品技術企画評価院(IPET)国家R&amp;D · 2026–2030",
-         "臨床意思決定支援システム(CDSS)に向けた犬の腫瘍の薬剤推薦アルゴリズムを開発(社内R&amp;D・未公開)"),
+         "犬の腫瘍に対する薬剤推薦の研究(社内R&amp;D・未公開)"),
         ("CT脳出血検出", "ソウル科学技術大学 × SK / 亜洲大学校病院 · 2019",
          "脳出血セグメンテーション(U-Net、Dice&nbsp;0.66、テスト50名)とスライス分類(正解率&nbsp;0.90、テスト143名)。外部RSNAデータでも順位性能を維持し、class-activation mapで出血部位に基づく判断を確認"),
     ],
@@ -311,7 +308,7 @@ JA = {
         ("KPIs 2024チャレンジ · WSIレベル部門",
          "2位 · 糸球体セグメンテーション · MICCAI 2024 併催 · Medical Image Analysis 2026 掲載"),
         ("精密腫瘍学に向けたPan-Sarcomaプロテオゲノムプロファイリング",
-         "国立がんセンター 韓米がん共同研究事業 · 国際共同研究 · ヒト肉腫(慶熙大学校医療院)+犬の腫瘍(建国大学校獣医科大学・海外のがんセンター) · 2025–2028 · 研究員として参画"),
+         "国立がんセンター 韓米がん共同研究事業 · 国際共同研究 · 2025–2028 · 研究員として参画"),
         ("獣医腫瘍学に向けたバーチャルセルCDSS",
          "農林食品技術企画評価院(IPET) · 2026–2030(進行中) · 研究員として参画"),
         ("がん病理診断向け汎用AIの開発・実用化",
@@ -326,7 +323,7 @@ JA = {
         ('AI創薬に関する韓国語電子書籍2冊を共著(BOOKK)', '2026 · 『질병의 신호를 읽어라』『약이 될 분자를 찾아라』 · AI・数学パートを執筆 · OMIXAIの同僚と業務外の自主プロジェクト'),
     ],
     "talks": [
-        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · ポスター発表(採択) · 共同筆頭・責任著者 · doi.org/10.5281/zenodo.24068874'),
+        ('Predictability is not substitutability: a cost-of-substitution framework for H&amp;E-based molecular prediction across 5 cancers', 'BIOINFO/GIW ISCB-Asia 2026 · ポスター発表 · 共同筆頭・責任著者 · doi.org/10.5281/zenodo.24068874'),
         ('Predicting Protein Receptor Status from H&amp;E-stained Images in Breast Cancer', 'AACR年次総会 2023 · ポスター発表 · 筆頭著者'),
         ('Recurrence Risk Prediction Based on Automatic Histologic Analysis of Breast Cancer Using Whole Slide Images', 'AACR年次総会 2022 · ポスター発表 · 筆頭著者'),
         ('A Deep Learning based Pancreatic Adenocarcinoma Survival Prediction Model Applicable to Adenocarcinoma of Other Organs', 'AACR年次総会 2022 · ポスター発表 · 共著者'),

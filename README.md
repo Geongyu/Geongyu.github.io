@@ -68,7 +68,7 @@ Multimodal & Representation Learning · Interpretability & Explainable AI · Gen
 **Conferences.** Original posters and slides are in [`archive/conferences/`](archive/conferences/).
 
 - BIOINFO/GIW ISCB-Asia 2026 · *Predictability is not substitutability: a cost-of-substitution framework for H&E-based molecular prediction across 5 cancers* · accepted poster (P082), co-first, corresponding & presenting author · [long abstract (Zenodo)](https://doi.org/10.5281/zenodo.24068874) · [code](https://github.com/Geongyu/predictability-substitutability)
-- BIOINFO/GIW ISCB-Asia 2026 · *A reliability map for per-gene multiome RNA velocity parameters in single-cell kinetics* · accepted oral, co-author (also accepted to ML4H 2026 Findings)
+- BIOINFO/GIW ISCB-Asia 2026 · *A reliability map for per-gene multiome RNA velocity parameters in single-cell kinetics* · oral, co-author (also accepted to ML4H 2026 Findings)
 - AACR 2023 · *Predicting protein receptor status from H&E-stained images in breast cancer* · poster, first author
 - AACR 2022 · *Recurrence risk prediction based on automatic histologic analysis of breast cancer using whole slide images* · poster, first author
 - AACR 2022 · *A deep learning based pancreatic adenocarcinoma survival prediction model applicable to adenocarcinoma of other organs* · poster, co-author
@@ -80,7 +80,7 @@ Multimodal & Representation Learning · Interpretability & Explainable AI · Gen
 
 | | | |
 |:--|:--|:--|
-| **OMIXAI** (fmr. RadiSen) | AI Researcher | Feb 2025 – present · lead multi-omics model R&D that combines proteomics and RNA with H&E for drug-response prediction in an 8-person team (4 proteomics, 4 AI; in progress) · veterinary oncology CDSS drug-recommendation algorithm · external validation of drug-response models on an independent human-sarcoma cohort (drug-level ranking held at a moderate level; the initially weak cell-line-level ranking improved with drug-specific interaction terms) · LLM-based proteomics auto-insight system (FastAPI, Next.js, LangChain; deployed in-house for ~9 months; prototyped agent interpretation of model predictions and SHAP attributions) · co-authored G2L and the TNBC spatial-proteomics preprint · planned and ran OMIXAI's Arc Institute Virtual Cell Challenge entry |
+| **OMIXAI** (fmr. RadiSen) | AI Researcher | Feb 2025 – present · drug-response prediction from proteomics in human and canine tumors (in progress, not public) · LLM-based proteomics analysis system that cut one analysis from about a week to 1–2 hours; deployed in-house for ~9 months · co-authored G2L and the TNBC spatial-proteomics preprint · planned and ran OMIXAI's Arc Institute Virtual Cell Challenge entry |
 | **Deep Bio** | AI Researcher | Mar 2021 – Jan 2025 · computational pathology · built a WSI pipeline (500+ slides) · contributed to pre-deployment model validation and regulatory documentation for a medical-AI product submitted to Korea's MFDS · led prostate metastasis & recurrence-risk projects · KPIs 2024 Challenge (2nd, whole-slide track) · first-author presentations on breast-cancer pathology AI at AACR (2022, 2023) and USCAP (2022) |
 | **Nuricon** | Intern | 2021 · parking-lot fire-detection AI |
 
@@ -92,7 +92,7 @@ Multimodal & Representation Learning · Interpretability & Explainable AI · Gen
 
 ## Funded research programs <sub>(participating researcher)</sub>
 
-- **Pan-Sarcoma Proteogenomic Profiling for Precision Oncology** · National Cancer Center Korea, Korea–US Cancer Joint Research Program (RS-2025-02243055) · international collaboration · two parallel studies: human sarcoma (Kyung Hee Univ. Medical Center) and canine tumors (Konkuk Univ. College of Veterinary Medicine and an overseas cancer center), with external validation on an independent human-sarcoma dataset · 2025 – 2028 · in progress, no public results yet
+- **Pan-Sarcoma Proteogenomic Profiling for Precision Oncology** · National Cancer Center Korea, Korea–US Cancer Joint Research Program (RS-2025-02243055) · international collaboration · 2025 – 2028 · in progress, no public results yet
 - **Virtual-Cell CDSS for Veterinary Oncology** · IPET / Ministry of Agriculture, national R&D (RS-2026-25527499) · 2026 – 2030, ongoing
 - **General-Purpose AI for Cancer Pathology Diagnosis** · lead: Deep Bio, national R&D · program 2021 – 2025 · my participation Apr 2021 – Jan 2025
 

@@ -458,7 +458,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <p class="role">AIリサーチャー · OMIXAI</p>
       <p class="research-focus">Multimodal Learning · Reliable ML · LLM Systems</p>
       
-      <p class="lede">異なるデータを一つの表現に結びつけ、学習時に見ていない環境でも性能が保たれるかを検証します。モデル研究からデータパイプライン、LLMベースの自動化システムの社内導入まで、自ら実装してきました。最近は薬剤応答モデリングとLLMエージェントのワークフローへと領域を広げています。</p>
+      <p class="lede">異なるデータを一つの表現に結びつけ、学習時に見ていない環境でも性能が保たれるかを検証します。モデル研究からデータパイプライン、LLMベースの自動化システムの社内導入まで、自ら実装してきました。最近は基盤モデルの微調整とLLMエージェントのワークフローへと領域を広げています。</p>
       
       <div class="chips">
         <a class="chip cv" id="cvbtn" href="/assets/Geongyu_Lee_CV_AI_JA.pdf" download>CV (PDF)</a>
@@ -471,7 +471,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     <div class="ledger" aria-label="Selected publications">
       <div class="ledger-h"><span>主な研究</span></div>
       <a class="pub" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener"><span class="pub-fig"><img src="/assets/thumb_mospr.jpg" alt="" width="64" height="64"></span><span class="t">MoSPR: 組織画像から遺伝子発現を予測、領域ごとに分解可能</span><span class="v first"><span class="meta-unit">2026</span> <span class="meta-unit">プレプリント</span> <span class="meta-unit">共同筆頭著者</span></span></a>
-      <a class="pub" href="#molecular-substitution"><span class="pub-fig"><img src="/assets/thumb_giw.jpg" alt="" width="64" height="64"></span><span class="t">高精度でも分子検査を代替できないとき</span><span class="v first"><span class="meta-unit">BIOINFO/GIW ISCB-Asia 2026</span> <span class="meta-unit">ポスター採択</span> <span class="meta-unit">共同筆頭・責任著者</span></span></a>
+      <a class="pub" href="#molecular-substitution"><span class="pub-fig"><img src="/assets/thumb_giw.jpg" alt="" width="64" height="64"></span><span class="t">高精度でも分子検査を代替できないとき</span><span class="v first"><span class="meta-unit">BIOINFO/GIW ISCB-Asia 2026</span> <span class="meta-unit">ポスター発表</span> <span class="meta-unit">共同筆頭・責任著者</span></span></a>
       
       <a class="pub" href="https://arxiv.org/abs/2510.11176" target="_blank" rel="noopener"><span class="pub-fig tile" aria-hidden="true">AAAI<br>2026</span><span class="t">G2L: ギガスケール病理基盤モデルを軽量エンコーダへ蒸留</span><span class="v"><span class="meta-unit">AAAI 2026 ワークショップ(W3PHIAI)</span> <span class="meta-unit">論文採択</span> <span class="meta-unit">共著者</span></span></a>
 
@@ -486,14 +486,14 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
     <div class="about">
 <div class="about-text">
 <p>産業界で5年以上、機械学習の研究開発に携わり、課題設定、データパイプライン構築、モデルの実装と検証、論文執筆まで全工程を担ってきました。</p>
-<p>研究の中心には、異なるモダリティを結びつける表現学習、予測の根拠を構造的に分解する解釈可能性、そして分布シフトや交絡のもとでモデルがどこで失敗するかを見極める評価があります。不確実な入力では予測を保留し、グループ分離検証と事前に定めたプロトコルで過大評価を防ぎます。</p>
+<p>研究の中心には、異なるモダリティを結びつける表現学習、予測の根拠を構造的に分解する解釈可能性、そして分布シフトや交絡のもとでモデルがどこで失敗するかを見極める評価があります。不確実な入力では予測を保留し、グループ分離検証と事前に定めたプロトコルで過大評価がないかを点検します。</p>
 <p>これらの研究は主に、ラベルの取得コストが高く、施設ごとに分布が異なり、韓国MFDSの承認基準も満たす必要がある医療・バイオデータで磨いてきました。厳しい制約のもとで検証した表現学習、モデル軽量化、LLMシステム実装の経験を、より幅広いデータとAIの課題に応用しています。</p>
 
 
 </div>
       <div class="aside">
         <h3>研究テーマ</h3>
-<ul class="evidence"><li><span class="it">マルチモーダル表現学習</span><span class="ev">画像・プロテオミクス・RNAなど形式の異なるデータを共通表現に統合し、学習データが少ない条件でも機能するモデル(MoSPR)</span></li><li><span class="it">解釈可能性と根拠の分解</span><span class="ev">予測を大域・領域別の寄与に分解(MoSPR)、SHAPやclass-activation mapでモデルが正しい根拠を見ているかを確認</span></li><li><span class="it">分布シフトと評価の信頼性</span><span class="ev">施設分離検証、交絡の点検、事前に定めたプロトコルでデータリークや過大な性能を排除。不確実な領域での予測保留(MurSS)</span></li><li><span class="it">LLMシステムと効率的なモデル</span><span class="ev">LLMベースの解析パイプラインを社内サーバーに導入、知識蒸留による基盤モデルの軽量化(G2L)、LoRA/PEFTによる適応</span></li></ul>
+<ul class="evidence"><li><span class="it">マルチモーダル表現学習</span><span class="ev">組織画像から遺伝子発現を予測するクロスモーダルモデル。学習データを減らしても比較手法を上回る性能を維持(MoSPR)</span></li><li><span class="it">解釈可能性と根拠の分解</span><span class="ev">予測を大域・領域別の寄与に分解(MoSPR)、SHAPやclass-activation mapで予測に寄与した特徴と領域を確認</span></li><li><span class="it">分布シフトと評価の信頼性</span><span class="ev">施設分離検証、交絡の点検、事前に定めたプロトコルでデータリークや過大な性能を排除。不確実な領域での予測保留(MurSS)</span></li><li><span class="it">LLMシステムと効率的なモデル</span><span class="ev">LLMベースの解析パイプラインを社内サーバーに導入、知識蒸留による基盤モデルの軽量化(G2L)、LoRA/PEFTによる適応</span></li></ul>
 
       </div>
     </div>
@@ -503,7 +503,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
   <!-- STRENGTHS -->
   <section class="block" id="strengths">
     <div class="head"><h2>チームにもたらせること</h2></div>
-    <div class="about"><div class="aside bring"><ul><li><strong>本番運用とシステム実装。</strong>LLMベースの自動解釈システムを社内サーバーに導入して約9か月運用し、多施設データパイプラインとDockerベースのサーバー自動化ツールを構築しました。</li><li><strong>分散学習から微調整・検証まで。</strong>FSDP/DDPによる分散学習(Deep Bio)とLoRA/PEFTによる基盤モデルの微調整(OMIXAI)を行い、韓国MFDSへの承認申請に向けたモデル検証と文書作成に参加しました。</li><li><strong>メンタリングと査読。</strong>Codeitのメンターとして若手30名以上と8つ以上のプロジェクトチームを指導し、ML4H 2026の査読者を務めています。</li><li><strong>エージェントワークフローと研究ツール。</strong>GPT・Gemini・Claudeの5つのエージェントが隔離されたDocker環境で互いの研究設計と結果に反論し合う相互レビュー体制を構築・運用しました。研究コードはチームで使えるツールにまとめました：siRNA効果予測のパッケージ・CLI・Web(MLflowで記録)、元の結果と一致したまま30〜37倍高速化したPPIベースの作用機序(MoA)解析パイプライン。</li></ul></div></div>
+    <div class="about"><div class="aside bring"><ul><li><strong>本番運用とシステム実装。</strong>LLMベースの自動解釈システムを社内サーバーに導入して約9か月運用し、多施設データパイプラインとDockerベースのサーバー自動化ツールを構築しました。</li><li><strong>分散学習から微調整・検証まで。</strong>FSDP/DDPによる分散学習(Deep Bio、GPU 8基から最大80基)とLoRA/PEFTによる基盤モデルの微調整(OMIXAI)を行い、韓国MFDSへの承認申請に向けたモデル検証と文書作成に参加しました。</li><li><strong>メンタリングと査読。</strong>Codeitのメンターとして若手30名以上と8つ以上のプロジェクトチームを指導し、ML4H 2026の査読者を務めています。</li><li><strong>エージェントワークフローと研究ツール。</strong>GPT・Gemini・Claudeの5つのエージェントが隔離されたDocker環境で互いの研究設計と結果に反論し合う相互レビュー体制を構築・運用しました。人が毎回繰り返していた解析は自動化し、確認だけで済むようにしました。元の結果と一致したまま30〜37倍高速化しています。</li></ul></div></div>
   </section>
 
   <!-- EXPERIENCE -->
@@ -514,13 +514,13 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="when"><span class="co">OMIXAI</span><span>2025.02 – 現在</span><br><span class="loc">ソウル · 旧RadiSen</span></div>
         <div class="what">
           <h3>AIリサーチャー</h3>
-          <div class="sub">クロスモーダル学習 · マルチオミクス · 薬剤応答</div>
-          <ul><li>LLMベースのプロテオミクス自動解釈システムを設計・実装(FastAPI・Next.js・LangChain、GPT-4o/Gemini)し、プロテオミクス解析1件を手作業の約1週間から1〜2時間(基本レポートは30分以内)に短縮。社内サーバーで約9か月運用。モデル予測とSHAP寄与度を解釈する連携プロトタイプも実装</li><li>プロテオミクス・RNA・H&amp;Eを統合した薬剤応答予測のマルチオミクスR&amp;Dの技術リード(プロテオーム解析4名・AI 4名の8人チーム)。プロテオーム基盤モデルのLoRA/PEFT微調整、協力会社とのデータ転送システム構築</li><li>獣医腫瘍CDSSの薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題で独立したヒト肉腫コホートを用いて薬剤応答モデルを外部検証</li><li>H&amp;Eから遺伝子発現を予測するMoSPRの共同筆頭著者(コード公開)、Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当</li></ul>
+          <div class="sub">LLMシステム · クロスモーダル学習 · 基盤モデルの微調整</div>
+          <ul><li>LLMベースのプロテオミクス解析システムを設計・実装し、解析1件を手作業の約1週間から1〜2時間(基本レポートは30分以内)に短縮。社内で約9か月運用</li><li>プロテオミクスに基づく薬剤応答予測モデルを開発(ヒト・犬の腫瘍)</li><li>H&amp;Eから遺伝子発現を予測するMoSPRの共同筆頭著者(コード公開)、Arc Institute Virtual Cell ChallengeへのOMIXAI参加を企画から実験まで担当</li></ul>
         <details class="project-detail"><summary>詳細</summary><ul>
-            <li>プロテオーム基盤モデル用コーパスの構築とLoRA/PEFTによる微調整</li>
+            <li>プロテオーム基盤モデルをLoRA/PEFTで微調整</li>
             <li>公開された分子基盤モデル(MiniMol)を事前学習から再現し、約8,300万分子のデータセット(PM6)からスキャフォールド基準のサブセットを作成して、事前学習データ量による性能変化を検証(GNN・RDKit)</li>
-            <li>獣医腫瘍CDSS(IPET国家R&D)向けの犬の腫瘍に対する薬剤推薦アルゴリズムを開発し、Pan-Sarcoma課題では独立したヒト肉腫コホートで薬剤応答モデルを外部検証(薬剤間の順位予測は維持され、低かった細胞株間の順位予測は薬剤ごとの交互作用項で改善)</li>
-            <li>H&E画像から遺伝子発現を予測するMoSPRの共同筆頭著者(プレプリント・コード公開)。CPNNを参考に検証方法と比較モデルを自ら設計・選定し、ベースライン比較を含む実験の約半分を担当</li>
+            <li>ヒトと犬の腫瘍の薬剤応答予測モデルを開発(成果は未公開)</li>
+            <li>H&E画像から遺伝子発現を予測するMoSPRの共同筆頭著者(プレプリント・コード公開)。モデルを共同で実装し、検証方法の設計と比較モデル14種の選定を行い、実験の約半分を担当。比較モデルの実行環境と論文結果の再現コードを整備して公開</li>
             <li>G2L論文(AAAI 2026 ワークショップ W3PHIAI 論文採択、共著者による口頭発表)およびトリプルネガティブ乳がんの空間プロテオミクス研究(プレプリント、2026)の共著者</li>
             
           </ul></details></div>
@@ -535,7 +535,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
             <li>2施設の乳がん再発研究(Scientific Reports 2025)の筆頭著者。WSIパイプラインを構築し、500枚以上のスライドを処理</li>
             <li>Deep BioチームでのKPIs 2024チャレンジ向け糸球体セグメンテーションモデルの開発(WSIレベル部門2位、MICCAI 2024)。チャレンジ報告論文(Medical Image Analysis、2026)の共著者</li>
             <li>AACR(2022、2023)・USCAP(2022)で乳がん病理AI研究を筆頭著者として発表。膵臓がん・乳がんの生存予測に関するポスター発表の共著者</li>
-            <li>病理モデルの学習でDDP/FSDPによる分散学習を運用</li>
+            <li>病理モデルの学習でDDP/FSDPによる分散学習を運用。GPU 8基のサーバー1台から、RTX A5000を8基搭載したサーバー10台を10Gネットワークで接続した80基の規模まで実施</li>
             
           </ul></details></div>
       </div>
@@ -558,7 +558,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="card-body">
           <div class="k">サイドプロジェクト · NVIDIA Agentic AIハッカソン2026 · 1位</div>
           <h3>FlyGate：創薬探索と医薬品安全性監視</h3>
-          <div class="tagline"><span class="meta-unit"><span>追加学習なしのNIM検証 · OpenFold3 RMSD</span> <b>1.0 Å</b></span> <span class="meta-unit"><span><span class="term">Boltz-2</span> 親和性</span> <b>ρ 0.767</b></span> <a href='https://flygate.kr' target='_blank' rel='noopener'>live ↗</a> <a href='https://github.com/Team-FlyGate/Project-FlyGate' target='_blank' rel='noopener'>code ↗</a></div>
+          <div class="tagline"><span class="meta-unit"><span>公開モデル自体の性能確認 · OpenFold3 RMSD</span> <b>1.0 Å</b></span> <span class="meta-unit"><span><span class="term">Boltz-2</span> 親和性</span> <b>ρ 0.767</b></span> <a href='https://flygate.kr' target='_blank' rel='noopener'>live ↗</a> <a href='https://github.com/Team-FlyGate/Project-FlyGate' target='_blank' rel='noopener'>code ↗</a></div>
           <p>NVIDIA Agentic AI Hackathon 2026(主催パートナー: FAST CAMPUS)で決勝TOP 5に進み、1位を獲得した5人チームの作品です。市販前の標的結合予測(FlyDiscovery)と市販後の有害事象監視(FlyVigilance)を一つのエージェントでつなぎます。BioNeMo NIM(OpenFold3 · DiffDock · <span class="term">Boltz-2</span>)で構造予測から親和性まで評価するFlyDiscoveryモジュールと探索ワークベンチUIを担当しました。</p>
         </div>
       </article>
@@ -567,8 +567,18 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="card-body">
           <div class="k">LLM · プロテオミクス · OMIXAI</div>
           <h3>LLMベースのプロテオミクス自動解釈システム</h3>
-          <div class="tagline"><span class="meta-unit">FastAPI · Next.js · LangChain</span> <span class="meta-unit">GPT-4o / Gemini</span> <span class="meta-unit">社内サーバー導入 · 約9か月</span></div>
-          <p>プロテオミクスデータをアップロードすると、クラスタリング、群間比較(DE)、機能解析(Enrichr)、タンパク質相互作用ネットワーク(STRING)を経てPDFレポートを自動作成し、LLMが結果の生物学的意味を解釈して質問に答えるシステムです。PRDの作成からバックエンド・フロントエンド・ジョブキューの実装までを担当し、社内サーバーで約9か月運用しました。薬剤応答モデルの予測とSHAP寄与度をエージェントに渡して解釈させる連携版もプロトタイプとして作りました。</p>
+          <div class="tagline"><span class="meta-unit">解析1件 約1週間 → 1〜2時間</span> <span class="meta-unit">社内導入 · 約9か月</span></div>
+          <p>プロテオミクスデータをアップロードすると、解析からレポート作成までを自動で行い、LLMが結果を説明して質問に答えるシステムです。企画からバックエンド・フロントエンドの実装、社内導入までを担当し、約9か月運用しました。</p>
+        </div>
+      </article>
+
+      <article class="card with-figure">
+        <a class="card-fig" href="/assets/proj_kbeautygate_architecture.jpg" target="_blank" rel="noopener"><img src="/assets/proj_kbeautygate_architecture.jpg" alt="K-BeautyGate architecture: one Python workflow run on a Vercel web demo and inside an NVIDIA OpenShell sandbox on Brev" loading="lazy"></a>
+        <div class="card-body">
+          <div class="k">サイドプロジェクト · NVIDIA Agentic AIハッカソン2026 · 本選</div>
+          <h3>K-BeautyGate：サンドボックスで検証した訪韓客向けK-ビューティー買い物エージェント</h3>
+          <div class="tagline"><span class="meta-unit"><span>Nemotron + ルール検査</span> <b>韓 / 英 / 日 / 中</b></span> <span class="meta-unit"><span>ポリシー外アクセスの拒否</span> <b>4 / 4</b></span> <a href='https://k-beauty-gate-zeta.vercel.app/' target='_blank' rel='noopener'>live ↗</a> <a href='https://github.com/Team-FlyGate/K-BeautyGate' target='_blank' rel='noopener'>code ↗</a></div>
+          <p>同じハッカソンの本選でTeam FlyGate(5人)が制作した作品で、決勝には上記のFlyGateで進出し、1位を獲得しました。訪問者の好み・避けたい成分・予算・時間から、根拠付きの製品推薦、店舗ルート、店員に見せる韓国語カードを作ります。中核のPythonワークフロー、WebデモとVercelデプロイ、韓国MFDS・台湾TFDAの成分・回収データとの照合、危険な依頼やプロンプトインジェクション文書を拒否する検査を担当しました。同じコードをBrev上のNVIDIA OpenShellサンドボックスで実行し、通常のモデル呼び出しは許可され、ポリシー外のファイル・ネットワークアクセスは拒否されることを実行記録で確認しました。</p>
         </div>
       </article>
 
@@ -587,7 +597,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="k">医療画像 · ソウル科学技術大学 × SK / 亜洲大学病院 · 2019</div>
           <h3>CT脳出血検出</h3>
           <div class="tagline"><span class="meta-unit"><span>セグメンテーションDice</span> <b>0.66</b></span> <span class="meta-unit"><span>スライス正解率</span> <b>0.90</b></span> <span class="meta-unit">外部RSNAデータ(67万枚)で性能を維持</span> <a href='https://github.com/Geongyu/SK-Project' target='_blank' rel='noopener'>code ↗</a></div>
-          <p>ソウル科学技術大学データインテリジェンス研究室の産学課題(2019.06–12、責任者 ファン・サンフム教授)に主要参加研究員として参加しました。脳出血領域のセグメンテーション(<span class="term">U-Net</span>、学習279名・テスト50名)とスライス分類(EfficientNet、学習523名・テスト143名)のモデルを構築しました。スライス厚が5 mmのため、3Dより2Dモデルが優れていました。外部のRSNA脳出血データでも分類の順位性能は低下せず、<span class="term">class-activation</span> mapでモデルが出血部位を見て判断していることを確認しました。見逃したスライスの80%は正解ラベルが100ピクセル以下で、モデルよりラベルノイズの問題に近いものでした。</p>
+          <p>ソウル科学技術大学データインテリジェンス研究室の産学課題(2019.06–12、責任者 ファン・サンフム教授)に主要参加研究員として参加しました。脳出血領域のセグメンテーション(<span class="term">U-Net</span>、学習279名・テスト50名)とスライス分類(EfficientNet、学習523名・テスト143名)のモデルを構築しました。スライス厚が5 mmのため、3Dより2Dモデルが優れていました。外部のRSNA脳出血データでも分類の順位性能は低下せず、<span class="term">class-activation</span> mapでモデルが出血部位を見て判断していることを確認しました。見逃したスライスの80%は正解領域が100ピクセル以下と非常に小さいものでした。</p>
         </div>
       </article>
 
@@ -596,35 +606,26 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="k">精密腫瘍学 · OMIXAI</div>
           <h3>獣医腫瘍CDSS・バーチャルセル</h3>
           <div class="tagline"><span class="meta-unit">犬の薬剤推薦</span> <span class="meta-unit">IPET国家R&D · 2026–2030</span> <span class="meta-unit">CRISPR摂動</span></div>
-          <p>臨床意思決定支援システム(CDSS)に向け、犬の腫瘍に対する薬剤推薦アルゴリズムを開発しました。Arc Institute Virtual Cell ChallengeではOMIXAIの参加を企画から実験まで担当し、多能性幹細胞のCRISPRノックダウン応答を予測しました。</p>
+          <p>犬の腫瘍に対する薬剤推薦を研究しています。Arc Institute Virtual Cell ChallengeではOMIXAIの参加を企画から実験まで担当し、多能性幹細胞のCRISPRノックダウン応答を予測しました。</p>
         </div>
       </article>
 
       <article class="card">
         <div class="card-body">
-          <div class="k">OMIXAI · 国際共同研究 · 国立がんセンター課題</div>
-          <h3><span class="term">Pan-Sarcoma</span>：ヒトと犬の腫瘍の薬剤応答予測</h3>
+          <div class="k">薬剤応答 · OMIXAI</div>
+          <h3>ヒトと犬の腫瘍の薬剤応答予測</h3>
           <div class="tagline"><span class="meta-unit">参加研究員</span> <span class="meta-unit"><span class="term">2025–2028</span></span> <span class="meta-unit">進行中</span> <span class="meta-unit">成果は未公開</span></div>
-          <p>Pan-Sarcomaプロテオゲノム研究は、同じ期間に二つの研究として進めています。慶熙大学校医療院とはヒトの肉腫を、建国大学校獣医科大学および海外のがんセンターとは犬の腫瘍を扱います。独立したヒト肉腫コホートでの外部検証では、薬剤間の順位予測は維持され、低かった細胞株間の順位予測は薬剤ごとの交互作用項を導入して改善しました。犬の研究では、協力機関から提供された腫瘍のプロテオミクス・H&E画像・RNAを統合し、薬剤応答予測と分子解析を行っています。肉腫から始まったデータは、現在は複数のがん種に拡大しています。</p>
+          <p>ヒトと犬の腫瘍を対象に、プロテオミクスから薬剤応答を予測するモデルを開発しています。詳細と成果はまだ公開していません。</p>
         </div>
       </article>
 
-
-      <article class="card">
-        <div class="card-body">
-          <div class="k">マルチオミクス · OMIXAI</div>
-          <h3>デュアルターゲットsiRNA候補選定に向けたRNA–タンパク質解析</h3>
-          <div class="tagline"><span class="meta-unit"><span>遺伝子</span> <b>11,238</b></span> <span class="meta-unit"><span>Spearman中央値</span> <b>ρ 0.441</b></span> <span class="meta-unit">CPTAC GBM 100名</span></div>
-          <p>膠芽腫(GBM)のデュアルターゲットsiRNA課題の一環です。CPTAC GBM患者100名のトランスクリプトームとプロテオームを対応づけ、RNA発現がタンパク質量をどの程度反映するかを遺伝子ごとに評価しました。1,000回のpermutation、多重検定補正、変動性・低発現・欠損のフラグ、感度分析を経て、ウェットラボ実験の候補を順位付けるための根拠表にまとめました。その後、siRNA効果予測をPythonパッケージとCLIにまとめ、MLflowでの実験記録・Webページ・チュートリアルまで整えてチームに展開しました。</p>
-        </div>
-      </article>
 
       <article class="card">
         <div class="card-body">
           <div class="k">表現学習 · OMIXAI</div>
           <h3>プロテオーム・分子基盤モデル</h3>
           <div class="tagline"><span class="meta-unit">LoRA / PEFT微調整</span> <span class="meta-unit">MiniMol事前学習の再現</span> <span class="meta-unit">PM6 約8,300万分子</span> <span class="meta-unit">GNN · RDKit</span></div>
-          <p>プロテオーム基盤モデルの事前学習用コーパスを構築し、LoRA/PEFTで微調整しながら、固定埋め込みが元の特徴量より実際に優れているかを点検しました。別途、公開された分子基盤モデル(MiniMol)を事前学習から再現し、約8,300万分子のデータセット(PM6)でスキャフォールド基準の部分集合を作り、事前学習データ量による性能の変化を実験しました(GNN・RDKit)。</p>
+          <p>プロテオーム基盤モデルをLoRA/PEFTで微調整しました。別途、公開された分子基盤モデル(MiniMol)を事前学習から再現し、約8,300万分子のデータセット(PM6)でスキャフォールド基準の部分集合を作り、事前学習データ量による性能の変化を実験しました(GNN・RDKit)。</p>
         </div>
       </article>
 
@@ -647,19 +648,11 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <p>創薬初期の物性プロファイリングに向け、ADMET予測と薬物–標的相互作用のモデリングを行いました。病理画像のOODサンプルを定義してラベル付けを効率化する能動学習フレームワークも開発しました。社内R&Dのため未公開です。</p>
         </div>
       </article><article class="card with-figure">
-        <a class="card-fig" href="/assets/proj_kbeautygate_architecture.jpg" target="_blank" rel="noopener"><img src="/assets/proj_kbeautygate_architecture.jpg" alt="K-BeautyGate architecture: one Python workflow run on a Vercel web demo and inside an NVIDIA OpenShell sandbox on Brev" loading="lazy"></a>
-        <div class="card-body">
-          <div class="k">サイドプロジェクト · NVIDIA Agentic AIハッカソン2026 · 本選</div>
-          <h3>K-BeautyGate：サンドボックスで検証した訪韓客向けK-ビューティー買い物エージェント</h3>
-          <div class="tagline"><span class="meta-unit"><span>Nemotron + ルール検査</span> <b>韓 / 英 / 日 / 中</b></span> <span class="meta-unit"><span>OpenShell迂回アクセス拒否</span> <b>4 / 4</b></span> <a href='https://k-beauty-gate-zeta.vercel.app/' target='_blank' rel='noopener'>live ↗</a> <a href='https://github.com/Team-FlyGate/K-BeautyGate' target='_blank' rel='noopener'>code ↗</a></div>
-          <p>同じハッカソンの本選でTeam FlyGate(5人)が制作した作品で、決勝には上記のFlyGateで進出し、1位を獲得しました。訪問者の好み・避けたい成分・予算・時間から、根拠付きの製品推薦、店舗ルート、店員に見せる韓国語カードを作ります。中核のPythonワークフロー、WebデモとVercelデプロイ、韓国MFDS・台湾TFDAの成分・回収データとの照合、危険な依頼やプロンプトインジェクション文書を拒否する検査を担当しました。同じコードをBrev上のNVIDIA OpenShellサンドボックスで実行し、通常のモデル呼び出しは許可され、ポリシー外のファイル・ネットワークアクセスは拒否されることを実行記録で確認しました。</p>
-        </div>
-      </article><article class="card with-figure">
         <a class="card-fig" href="/assets/proj_screw.jpg" target="_blank" rel="noopener"><img src="/assets/proj_screw.jpg" alt="Machine-vision screw localization with circle detection" loading="lazy"></a>
         <div class="card-body">
           <div class="k">コンピュータビジョン · Fronttec</div>
           <h3>ねじ不良判別</h3>
-          <div class="tagline"><span class="meta-unit">5クラス</span> <span class="meta-unit"><b>1枚0.3秒未満</b></span></div>
+          <div class="tagline"><span class="meta-unit">5クラス</span> <span class="meta-unit">要件: 1枚0.3秒未満</span></div>
           <p>製造ラインの不良検出です(969枚、5クラス、1枚0.3秒以内の制約)。分類前に、深層学習ではなくマシンビジョンでねじ位置を特定して背景を除去し、精度を高めました。</p>
         </div>
       </article>
@@ -667,7 +660,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <div class="card-body">
           <div class="k">表形式データML · Zigbang</div>
           <h3>マンション成約価格予測</h3>
-          <div class="tagline"><span class="meta-unit">160万件</span> <span class="meta-unit">指標: RMSE</span></div>
+          <div class="tagline"><span class="meta-unit">160万件</span></div>
           <p>ソウル・釜山の成約価格を160万件のデータで予測しました。郵便番号で住所を再照合して誤記の地域を修正し、元データにない公共API特徴量(周辺の地下鉄・学校)を追加しました。</p>
         </div>
       </article>
@@ -701,10 +694,10 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
         <a class="paper-figure" href="https://doi.org/10.5281/zenodo.24166066" target="_blank" rel="noopener"><img src="/assets/pub_velocity_alpha.jpg" alt="Transcription rate α agrees across two multiome velocity methods (Spearman ρ = 0.88, 538 genes)" loading="lazy"></a>
 
         <div class="main">
-          <span class="venue"><span class="meta-unit">ML4H 2026 Findings</span> <span class="meta-unit">論文採択 · ポスター発表</span> <span class="meta-unit">共著者 · 発表者</span> <span class="meta-unit hl">BIOINFO/GIW ISCB-Asia 2026 口頭発表(採択)</span></span>
+          <span class="venue"><span class="meta-unit">ML4H 2026 Findings</span> <span class="meta-unit">論文採択 · ポスター発表</span> <span class="meta-unit">共著者 · 発表者</span> <span class="meta-unit hl">BIOINFO/GIW ISCB-Asia 2026 口頭発表</span></span>
           <h3>A reliability map for <span class="term">per-gene</span> multiome RNA velocity parameters in <span class="term">single-cell</span> kinetics</h3>
 
-        <details class="research-detail"><summary>研究概要</summary><p>マルチオームRNA velocityが出力する遺伝子別パラメータ(転写率α、分解率γ、クロマチン-転写ラグ)が本当に信頼できるかを検証しました。5つのvelocity手法を4つの観点(手法間再現性、ATAC-shuffle対照、外部マルチオームデータセット5件での再現、実測の合成・分解率との整合)で評価しました。手法間で再現されたのはαのみで、γとラグには独立した測定法による検証が必要です。</p><div class="metrics"><span class="meta-unit"><span>α再現性</span> <b>ρ = 0.88</b></span> <span class="meta-unit"><span>γ</span> <b>ρ ≈ −0.1</b></span> <span class="meta-unit">事前登録 6/6 通過</span></div></details></div>
+        <details class="research-detail"><summary>研究概要</summary><p>マルチオームRNA velocityが出力する遺伝子別パラメータ(転写率α、分解率γ、クロマチン-転写ラグ)が本当に信頼できるかを検証しました。5つのvelocity手法を4つの観点(手法間再現性、ATAC-shuffle対照、外部マルチオームデータセット5件での再現、実測の合成・分解率との整合)で評価しました。手法間で再現されたのはαのみで、γとラグには独立した測定法による検証が必要です。</p><div class="metrics"><span class="meta-unit"><span>α再現性</span> <b>ρ = 0.88</b></span> <span class="meta-unit"><span>γ</span> <b>ρ ≈ −0.1</b></span> <span class="meta-unit">事前登録した検証基準6項目をすべて通過</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://doi.org/10.5281/zenodo.24166066" target="_blank" rel="noopener">アーカイブ (Zenodo) ↗</a>
           <a class="go" href="https://github.com/biospin/velocity-reliability-map" target="_blank" rel="noopener">Code ↗</a>
@@ -793,7 +786,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">プレプリント</span> <span class="meta-unit">2026</span> <span class="meta-unit">査読中</span> <span class="meta-unit">共同筆頭著者 †</span></span>
           <h3><a href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">MoSPR: <span class="term">Histology-to-Gene</span> Expression Prediction with <span class="term">Morpho-Spatial</span> Macrostates and <span class="term">Low-Rank</span> Molecular Programs</a></h3>
 
-        <details class="research-detail"><summary>研究概要</summary><p>WSIパッチを形態学的ミクロ状態にまとめ、空間的隣接関係からマクロ状態(macrostate)を抽出し、低ランク分子プログラムで遺伝子発現を予測する線形回帰フレームワークです。TCGAの3がん種で14の比較手法を上回り、少ない学習データでもその優位を維持しました。線形構造のため、予測を大域・領域別の分子プログラムに分解して解釈できます。私はCPNNを参考に検証方法と比較モデルを自ら選定し、もう一人の共同筆頭著者と実験を分担して14の比較手法との実験を担当したほか、付録の一部執筆と原稿の校正を行いました。</p><div class="metrics"><span class="meta-unit"><span>遺伝子別PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">論文内の比較実験で15手法中1位</span></div></details></div>
+        <details class="research-detail"><summary>研究概要</summary><p>WSIパッチを形態学的ミクロ状態にまとめ、空間的隣接関係からマクロ状態(macrostate)を抽出し、低ランク分子プログラムで遺伝子発現を予測する線形回帰フレームワークです。TCGAの3がん種で14の比較手法を上回り、少ない学習データでもその優位を維持しました。線形構造のため、予測を大域・領域別の分子プログラムに分解して解釈できます。私はモデルを共同で実装し、検証方法の設計と14の比較手法の選定を行い、実験の約半分を担当しました。比較手法の実行環境と論文結果の再現コードも整備して公開しました。</p><div class="metrics"><span class="meta-unit"><span>遺伝子別PCC</span> <b>BRCA 0.413 · KIRC 0.334 · LUAD 0.358</b></span> <span class="meta-unit">論文内の比較実験で15手法中1位</span></div></details></div>
         <div class="gos">
           <a class="go" href="https://arxiv.org/abs/2609.34280" target="_blank" rel="noopener">arXiv ↗</a>
           <a class="go" href="https://github.com/Radisen-Panthera/MoSPR" target="_blank" rel="noopener">Code ↗</a>
@@ -808,7 +801,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <span class="venue"><span class="meta-unit">プレプリント</span> <span class="meta-unit">2026</span> <span class="meta-unit">共著者</span></span>
           <h3><a href="https://arxiv.org/abs/2608.03145" target="_blank" rel="noopener"><span class="term">AI-guided</span> deep visual proteomics reveals recurrence-associated <span class="term">morpho-molecular</span> signatures within <span class="term">triple-negative</span> breast cancers</a></h3>
 
-        <details class="research-detail"><summary>研究概要</summary><p>H&EベースのAIリスクスコアで空間プロテオミクスの解析領域を選定し、トリプルネガティブ乳がん156例を解析しました。高リスクニッチでは細胞増殖経路が、低リスクニッチでは免疫活性が顕著でした。ここから導いた13タンパク質シグネチャを画像ベースのリスクスコアと組み合わせると、予後予測性能が向上しました。</p><div class="metrics"><span class="meta-unit"><span>H&Eリスクモデル</span> <b>AUC 0.77 / <span class="term">C-index</span> 0.77</b></span> <span class="meta-unit">独立テスト</span> <span class="meta-unit"><span>H&E + 13タンパク質複合</span> <b>OOB <span class="term">C-index</span> 0.679 → 0.739</b></span></div></details></div>
+        <details class="research-detail"><summary>研究概要</summary><p>H&EベースのAIリスクスコアで空間プロテオミクスの解析領域を選定し、トリプルネガティブ乳がん156例を解析しました。高リスクニッチでは細胞増殖経路が、低リスクニッチでは免疫活性が顕著でした。ここから導いた13タンパク質シグネチャを画像ベースのリスクスコアと組み合わせると、予後予測性能が向上しました。</p><div class="metrics"><span class="meta-unit"><span>H&Eリスクモデル</span> <b>AUC 0.77 / <span class="term">C-index</span> 0.77</b></span> <span class="meta-unit">独立テスト</span> <span class="meta-unit"><span>H&E + 13タンパク質複合</span> <b>out-of-bag <span class="term">C-index</span> 0.679 → 0.739</b></span></div></details></div>
         <a class="go" href="https://arxiv.org/abs/2608.03145" target="_blank" rel="noopener">arXiv ↗</a>
       </article>
 
@@ -835,10 +828,10 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
       <article class="row" id="molecular-substitution">
 
         <div class="main">
-          <span class="venue"><span class="meta-unit">BIOINFO/GIW <span class="term">ISCB-Asia</span> 2026</span> <span class="meta-unit">ポスター発表(採択)</span> <span class="meta-unit">共同筆頭・責任著者・発表者</span></span>
+          <span class="venue"><span class="meta-unit">BIOINFO/GIW <span class="term">ISCB-Asia</span> 2026</span> <span class="meta-unit">ポスター発表</span> <span class="meta-unit">共同筆頭・責任著者・発表者</span></span>
           <h3>Predictability is not substitutability: a <span class="term">cost-of-substitution</span> framework for <span class="term">H&amp;E-based</span> molecular prediction across 5 cancers</h3>
 
-        <details class="research-detail"><summary>研究概要</summary><p>ソウル · 2026.11.<span class="term">17–20</span>。H&Eモデルの精度が高くても、分子検査を代替できるとは限りません。誤分類を治療経路の逸脱に換算した「代替コスト」を定義し、事前登録した単一プロトコル(UNI + <span class="term">CLAM-SB</span>、施設分離検証、label-shuffle対照)を5がん種(乳・肺・大腸・胃・頭頸部)に適用しました。肺・胃・頭頸部がんの予測は、検証結果が出る前にコミットで封印しました。封印した10エンドポイントのうち3つは陽性対照、7つは候補で、候補のうち確定は頭頸部がんのHPV状態(AUROC 0.959)のみ、残る6つはプロトコルが求める検証陽性25例に届かず「未決」と報告しました。最も性能が高かった肺の組織型(対照、AUROC 0.939)は施設交絡の検証で除外しました。乳がん・大腸がんの結果は報告のみで集計には含めていません。Pseudo Labとの共同研究。評価プロトコルの設計、解析の再実施と最終確定(子宮内膜がんへの拡張を含む)、抄録・原稿草稿の執筆を担当しました。</p><div class="metrics"><span class="meta-unit"><span>確定</span> <b>HNSC HPV · AUROC 0.959</b></span> <span class="meta-unit"><span>除外</span> <b>肺組織型 · V(site, label) = 1.0</b></span></div></details></div>
+        <details class="research-detail"><summary>研究概要</summary><p>ソウル · 2026.11.<span class="term">17–20</span>。H&Eモデルの精度が高くても、分子検査を代替できるとは限りません。誤分類を治療経路の逸脱に換算した「代替コスト」を定義し、事前登録した単一プロトコル(UNI + <span class="term">CLAM-SB</span>、施設分離検証、label-shuffle対照)を5がん種(乳・肺・大腸・胃・頭頸部)に適用しました。肺・胃・頭頸部がんの予測は、検証結果が出る前にコミットで封印しました。封印した10エンドポイントのうち3つは陽性対照、7つは候補で、候補のうち確定は頭頸部がんのHPV状態(AUROC 0.959)のみ、残る6つはプロトコルが求める検証陽性25例に届かず「未決」と報告しました。性能が高かった肺の組織型(対照、AUROC 0.939)は施設交絡の検証で除外しました。乳がん・大腸がんの結果は報告のみで集計には含めていません。Pseudo Labとの共同研究。評価プロトコルの設計、解析の再実施と最終確定(子宮内膜がんへの拡張を含む)、抄録・原稿草稿の執筆を担当しました。</p><div class="metrics"><span class="meta-unit"><span>確定</span> <b>HNSC HPV · AUROC 0.959</b></span> <span class="meta-unit"><span>除外</span> <b>肺組織型 · V(site, label) = 1.0</b></span></div></details></div>
         <div class="gos">
           <a class="go" href="https://doi.org/10.5281/zenodo.24068874" target="_blank" rel="noopener">抄録 (Zenodo) ↗</a><a class="go" href="/archive/conferences/GIW2026_poster_substitutability.pdf" target="_blank" rel="noopener">ポスター ↗</a>
           <a class="go" href="https://github.com/Geongyu/predictability-substitutability" target="_blank" rel="noopener">Code ↗</a>
@@ -1008,7 +1001,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
           <div class="sub">研究メンバー(ランナー) · 修了</div>
           <ul>
             <li>バイオ研究向けAIエージェントを扱う9名チームに参加</li>
-            <li>本プロジェクトから生まれた研究2件がBIOINFO/GIW ISCB-Asia 2026に採択(ポスター発表は共同筆頭・責任著者・発表者、口頭発表は共著者)。その後、共著研究がML4H 2026 Findingsトラックに採択され、ポスター発表予定</li>
+            <li>本プロジェクトから生まれた研究2件がBIOINFO/GIW ISCB-Asia 2026に採択(ポスター発表は共同筆頭・責任著者・発表者、口頭発表は共著者)。その後、共著研究がML4H 2026 Findingsトラックに採択され、ポスター発表</li>
           </ul>
         </div>
       </div>
@@ -1051,7 +1044,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
   <section class="block" id="skills">
     <div class="head"><h2>技術</h2></div>
 
-  <div class="two"><div class="skillset"><h3>深層学習</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">HuggingFace</span><span class="tag">PEFT / LoRA</span><span class="tag">Accelerate</span><span class="tag">DDP / FSDP</span></div></div><div class="skillset"><h3>MLOps・言語</h3><div class="tags"><span class="tag">Python</span><span class="tag">R · SQL · Bash</span><span class="tag">Docker · Slurm</span><span class="tag">W&amp;B · MLflow</span><span class="tag">FastAPI · Git</span></div></div><div class="skillset"><h3>病理画像解析</h3><div class="tags"><span class="tag">OpenSlide</span><span class="tag">QuPath</span><span class="tag">CLAM / weakly-supervised MIL</span><span class="tag">UNI · CONCH · Virchow</span><span class="tag">WSIタイリング</span></div></div><div class="skillset"><h3>バイオ / オミクス</h3><div class="tags"><span class="tag">scanpy · AnnData</span><span class="tag">シングルセル摂動</span><span class="tag">プロテオーム表現学習</span><span class="tag">分子表現学習 (GNN · RDKit)</span><span class="tag">ADMET</span></div></div></div></section><section class="block" id="funding"><div class="head"><h2>研究プロジェクト</h2><span class="note">参加研究員</span></div><details class="fold"><summary>課題一覧を見る</summary><div class="fund"><h3>精密腫瘍学に向けたPan-Sarcomaプロテオゲノムプロファイリング</h3><div class="meta">国立がんセンター 韓米がん共同研究事業 · RS-2025-02243055<br>国際共同研究 · ヒト肉腫(慶熙大学校医療院) · 犬の腫瘍(建国大学校獣医科大学 · 海外のがんセンター)<br>2025.04 – 2028.12 · 進行中 · 参加研究員</div></div><div class="fund"><h3>獣医腫瘍学に向けたバーチャルセルCDSS</h3><div class="meta">農林食品技術企画評価院(IPET) · 先端技術基盤 主要難治性疾患精密診断技術開発事業 · RS-2026-25527499<br>2026 – 2030 · 進行中 · 参加研究員</div></div><div class="fund"><h3>がん病理診断向け汎用AIの開発・実用化</h3><div class="meta">代表機関: Deep Bio · 国家R&D<br>事業期間 2021.04 – 2025.12 · 参加研究員(2021.04 – 2025.01)</div></div><div class="fund"><h3>CT画像に基づく脳出血検出AI(産学課題)</h3><div class="meta">ソウル科学技術大学 データインテリジェンス研究室 × SK · 亜洲大学病院データ<br>研究責任者 ファン・サンフム教授 · 2019.06 – 2019.12 · 終了 · 主要参加研究員</div></div><div class="fund"><h3>人工知能半導体融合専門人材育成事業</h3><div class="meta">韓国研究財団 · システム半導体融合専門人材育成事業 · RS-2020-NR047145<br>ソウル科学技術大学修士課程在学中に参加 · 終了 · 参加研究者(共同)</div></div></details></section>
+  <div class="two"><div class="skillset"><h3>深層学習</h3><div class="tags"><span class="tag">PyTorch</span><span class="tag">HuggingFace</span><span class="tag">PEFT / LoRA</span><span class="tag">Accelerate</span><span class="tag">DDP / FSDP</span></div></div><div class="skillset"><h3>MLOps・言語</h3><div class="tags"><span class="tag">Python</span><span class="tag">R · SQL · Bash</span><span class="tag">Docker · Slurm</span><span class="tag">W&amp;B · MLflow</span><span class="tag">FastAPI · Git</span></div></div><div class="skillset"><h3>病理画像解析</h3><div class="tags"><span class="tag">OpenSlide</span><span class="tag">QuPath</span><span class="tag">CLAM / weakly-supervised MIL</span><span class="tag">UNI · CONCH · Virchow</span><span class="tag">WSIタイリング</span></div></div><div class="skillset"><h3>バイオ / オミクス</h3><div class="tags"><span class="tag">scanpy · AnnData</span><span class="tag">シングルセル摂動</span><span class="tag">プロテオーム表現学習</span><span class="tag">分子表現学習 (GNN · RDKit)</span><span class="tag">ADMET</span></div></div></div></section><section class="block" id="funding"><div class="head"><h2>研究プロジェクト</h2><span class="note">参加研究員</span></div><details class="fold"><summary>課題一覧を見る</summary><div class="fund"><h3>精密腫瘍学に向けたPan-Sarcomaプロテオゲノムプロファイリング</h3><div class="meta">国立がんセンター 韓米がん共同研究事業 · RS-2025-02243055<br>国際共同研究<br>2025.04 – 2028.12 · 進行中 · 参加研究員</div></div><div class="fund"><h3>獣医腫瘍学に向けたバーチャルセルCDSS</h3><div class="meta">農林食品技術企画評価院(IPET) · 先端技術基盤 主要難治性疾患精密診断技術開発事業 · RS-2026-25527499<br>2026 – 2030 · 進行中 · 参加研究員</div></div><div class="fund"><h3>がん病理診断向け汎用AIの開発・実用化</h3><div class="meta">代表機関: Deep Bio · 国家R&D<br>事業期間 2021.04 – 2025.12 · 参加研究員(2021.04 – 2025.01)</div></div><div class="fund"><h3>CT画像に基づく脳出血検出AI(産学課題)</h3><div class="meta">ソウル科学技術大学 データインテリジェンス研究室 × SK · 亜洲大学病院データ<br>研究責任者 ファン・サンフム教授 · 2019.06 – 2019.12 · 終了 · 主要参加研究員</div></div><div class="fund"><h3>人工知能半導体融合専門人材育成事業</h3><div class="meta">韓国研究財団 · システム半導体融合専門人材育成事業 · RS-2020-NR047145<br>ソウル科学技術大学修士課程在学中に参加 · 終了 · 参加研究者(共同)</div></div></details></section>
 
   <!-- CONTACT -->
   <section class="block contact" id="contact">
@@ -1068,7 +1061,7 @@ footer .upd { display: block; margin-top: 6px; font-size: 13px; }
 </main>
 
 <footer><span>イ・ゴンギュ · 韓国・ソウル</span>
-  <span class="upd">最終更新 2026-12-15</span>
+  <span class="upd">最終更新 2026-12-17</span>
 </footer>
 
 <!-- Cookie-free visit counts (GoatCounter). Clicks on CV downloads, email and game links are counted as events. -->
